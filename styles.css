@@ -216,82 +216,6 @@ ol {
   color: var(--sky);
 }
 
-.nav-caret {
-  width: 8px;
-  height: 8px;
-  fill: #243C56;
-  transition: transform 0.2s ease, fill 0.2s ease;
-}
-
-.nav-item:hover .nav-caret {
-  fill: var(--sky);
-}
-
-.nav-item.has-dropdown {
-  padding-bottom: 14px;
-  margin-bottom: -14px;
-}
-
-.nav-item.has-dropdown::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 2.5px;
-  background: var(--yellow);
-  opacity: 0;
-  transition: opacity 0.2s ease;
-}
-
-.nav-item.has-dropdown:hover::after {
-  opacity: 1;
-}
-
-.nav-item.has-dropdown:hover > .nav-link {
-  color: var(--sky);
-}
-
-.nav-submenu {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  min-width: 210px;
-  background: var(--white);
-  border-radius: 0 0 12px 12px;
-  box-shadow: 0 12px 28px rgba(11, 60, 116, 0.14);
-  border: 1px solid #EAF2FA;
-  border-top: none;
-  padding: 10px 0;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(6px);
-  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
-  z-index: 110;
-}
-
-.nav-item.has-dropdown:hover .nav-submenu,
-.nav-item.has-dropdown:focus-within .nav-submenu {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-
-.nav-submenu a {
-  display: block;
-  padding: 10px 20px;
-  font-size: 14px;
-  font-weight: 500;
-  color: #1B4374;
-  white-space: nowrap;
-}
-
-.nav-submenu a:hover,
-.nav-submenu a.active {
-  background: #F1F9FF;
-  color: var(--sky);
-}
-
 .btn-header-cta {
   display: inline-flex;
   align-items: center;
@@ -1768,30 +1692,6 @@ ol {
     padding: 13px 4px;
     font-size: 15px;
   }
-  .nav-item.has-dropdown {
-    padding-bottom: 0;
-    margin-bottom: 0;
-  }
-  .nav-item.has-dropdown::after {
-    display: none;
-  }
-  .nav-submenu {
-    position: static;
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-    box-shadow: none;
-    border: none;
-    border-radius: 0;
-    padding: 0 0 8px 14px;
-    min-width: 0;
-    background: transparent;
-  }
-  .nav-submenu a {
-    padding: 8px 10px;
-    font-size: 14px;
-    border-radius: 8px;
-  }
   .mobile-menu-toggle {
     display: flex;
     width: 40px;
@@ -2166,10 +2066,6 @@ ol {
    ========================================================================== */
 .nav-link.active {
   color: var(--sky);
-}
-
-.nav-link.active .nav-caret {
-  fill: var(--sky);
 }
 
 .about-center-head {
