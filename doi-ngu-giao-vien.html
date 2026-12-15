@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đội ngũ giáo viên — Ngôn ngữ và EQ | Cánh Cam Books</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================================================================
+       HEADER: TOP SEARCH BAR + MAIN NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <form class="top-search" id="topSearchForm" role="search">
+          <input type="text" id="topSearchInput" placeholder="Từ khóa" aria-label="Tìm kiếm từ khóa" />
+          <button type="submit" aria-label="Tìm kiếm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="main-nav-bar">
+      <div class="container main-nav-inner">
+        <!-- Logo Ngôn ngữ và EQ -->
+        <a href="index.html" class="brand-logo" aria-label="Ngôn ngữ và EQ - Trang chủ">
+          <img src="cv/b230368378b4f208b06db3b760604583f6f085f3.png" alt="Ngôn ngữ và EQ" />
+        </a>
+
+        <!-- Navigation Menu -->
+        <nav aria-label="Điều hướng chính">
+          <ul class="nav-menu" id="mainNavMenu">
+            <li class="nav-item">
+              <a href="gioi-thieu.html" class="nav-link active">
+                Về chúng tôi
+                <svg class="nav-caret" viewBox="0 0 10 6"><polygon points="0,0 10,0 5,6"/></svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="chuong-trinh-hoc.html" class="nav-link">
+                Chương trình học
+                <svg class="nav-caret" viewBox="0 0 10 6"><polygon points="0,0 10,0 5,6"/></svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="luyen-thi.html" class="nav-link">
+                Luyện thi
+                <svg class="nav-caret" viewBox="0 0 10 6"><polygon points="0,0 10,0 5,6"/></svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="lich-khai-giang.html" class="nav-link">Lịch khai giảng</a>
+            </li>
+            <li class="nav-item">
+              <a href="goc-hoc-tap.html" class="nav-link">Góc học tập</a>
+            </li>
+            <li class="nav-item">
+              <a href="lien-he.html" class="nav-link">Liên hệ</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Header CTA -->
+        <a href="index.html#dang-ky-tu-van" class="btn-header-cta">Đăng ký tư vấn</a>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Mở menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       BREADCRUMB BAR
+       ==================================================================== -->
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li>
+          <a href="index.html" class="breadcrumb-home" aria-label="Trang chủ">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 2.5 11h2.8v9.5h5.2v-6h3v6h5.2V11h2.8L12 3Z"/>
+            </svg>
+          </a>
+        </li>
+        <li class="breadcrumb-sep" aria-hidden="true">/</li>
+        <li><a href="gioi-thieu.html" class="breadcrumb-link">GIỚI THIỆU</a></li>
+        <li class="breadcrumb-sep" aria-hidden="true">/</li>
+        <li class="breadcrumb-current" aria-current="page">ĐỘI NGŨ GIÁO VIÊN</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ====================================================================
+       MAIN SKY CANVAS: HEADING + 3x3 TEACHERS GRID + BOTTOM HILLS
+       ==================================================================== -->
+  <main class="teachers-page-canvas">
+    <section class="teachers-directory-section">
+      <!-- Intro Heading aligned over Sky/Heart/Swoosh Art -->
+      <div class="teachers-hero-head">
+        <p class="teachers-slogan-script" aria-hidden="true">Cùng con<br />vững bước tương lai</p>
+
+        <div class="teachers-hero-center">
+          <h1 class="teachers-hero-title">
+            Những người thắp sáng hành trình <span class="hl-sky">tri thức</span> và <span class="hl-pink">cảm xúc</span>
+          </h1>
+          <p class="teachers-hero-subtitle">Tận tâm – Chuyên nghiệp – Truyền cảm hứng</p>
+        </div>
+      </div>
+
+      <!-- 3x3 Horizontal Teacher Cards -->
+      <div class="container">
+        <div class="teachers-directory-grid">
+          <!-- Teacher 1 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/5ec3040462824654f7a4ee4b77b710c1e301b7bf.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 2 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/55d3b703d40b1a816eb87db47faf2c064fcde7fb.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 3 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/5ec3040462824654f7a4ee4b77b710c1e301b7bf.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 4 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/f3c9011f34aa9e8de24679c69da31e53e8c7baf9.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 5 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/83461e6848fa2bd6e2725bd5901506b347a2ea15.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 6 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/75e2a39460101986f460e5b0f5d18eba77b5cf62.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 7 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/55d3b703d40b1a816eb87db47faf2c064fcde7fb.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 8 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/5ec3040462824654f7a4ee4b77b710c1e301b7bf.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Teacher 9 -->
+          <article class="teacher-dir-card">
+            <div class="teacher-dir-photo">
+              <img src="cv/83461e6848fa2bd6e2725bd5901506b347a2ea15.png" alt="TS. Diệu Lan Hương" />
+            </div>
+            <div class="teacher-dir-info">
+              <h2 class="teacher-dir-name">TS. Diệu Lan Hương</h2>
+              <p class="teacher-dir-role">Chủ nhiệm CLB</p>
+              <span class="teacher-dir-divider" aria-hidden="true"></span>
+              <p class="teacher-dir-bio">
+                Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc
+              </p>
+              <a href="index.html#dang-ky-tu-van" class="teacher-dir-link">
+                Xem chi tiết
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decorative Bottom Stacked Books & Rolling Hills -->
+    <div class="teachers-bottom-hills" aria-hidden="true">
+      <img src="cv/a068d83deb5ff63b2e9b4c42a5fc25fc08d18fd5.png" alt="" />
+    </div>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER WITH WAVE OVER GREEN HILLS
+       ==================================================================== -->
+  <footer class="site-footer teachers-footer" id="footer">
+    <div class="footer-wave-wrap" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,44 C210,4 430,22 680,52 C950,84 1210,76 1440,44 L1440,120 L0,120 Z" fill="#00A4EB"/>
+        <path d="M0,78 C210,12 430,24 680,68 C940,114 1200,96 1440,56" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Column 1: Logo & Company Info -->
+          <div>
+            <div class="footer-logo-wrap">
+              <svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="camGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FF5722"/>
+                    <stop offset="55%" stop-color="#FF7A00"/>
+                    <stop offset="100%" stop-color="#FF3D00"/>
+                  </linearGradient>
+                </defs>
+                <path d="M44 17 A21 21 0 1 0 44 47 L37 40 A11 11 0 1 1 37 24 Z" fill="url(#camGrad)"/>
+                <circle cx="29" cy="32" r="8" fill="#1C3D6E"/>
+                <circle cx="32" cy="30" r="4" fill="#00C4FF"/>
+                <circle cx="15" cy="23" r="2.2" fill="#FFF"/>
+                <circle cx="15" cy="41" r="2.2" fill="#FFF"/>
+                <text x="58" y="34" font-family="'Be Vietnam Pro', sans-serif" font-size="22" font-weight="800" fill="#14325B">Cánh Cam</text>
+                <text x="174" y="34" font-family="'Be Vietnam Pro', sans-serif" font-size="18" font-weight="500" fill="#1B4374">Books</text>
+                <text x="59" y="53" font-family="'Be Vietnam Pro', sans-serif" font-size="12.5" font-weight="700" fill="#FF7E00">Yêu Văn - Hiểu Văn - Giỏi Văn</text>
+              </svg>
+            </div>
+
+            <h3 class="footer-company-name">CÔNG TY CỔ PHẦN SÁCH<br />CÁNH CAM</h3>
+            <p class="footer-mst">MST: 0110896942</p>
+
+            <ul class="footer-contact-list">
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M21 3L3 10.5l7.5 2.5L13 20.5 21 3z"/></svg>
+                <span><strong>Địa chỉ:</strong> Lô 2, số 35 Lê Văn Thiêm, Phường Thanh Xuân, Thành phố Hà Nội.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.58 1 1 0 0 1-.25 1.01l-2.2 2.2Z"/></svg>
+                <span><strong>Hotline:</strong> 0812 034 714</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5.1 8-5.1V7H4Zm0 2.75V17h16V9.75l-7.47 4.76a1 1 0 0 1-1.06 0L4 9.75Z"/></svg>
+                <span><strong>Email:</strong> canhcambooks.com@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: LINK NHANH -->
+          <div>
+            <h4 class="footer-col-title">LINK NHANH</h4>
+            <ul class="footer-links">
+              <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+              <li><a href="index.html#cac-hoat-dong">Cơ sở vật chất</a></li>
+              <li><a href="index.html#goc-hoc-tap">Tin tức &amp; Sự kiện</a></li>
+              <li><a href="index.html#dang-ky-tu-van">Liên hệ</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: CHÍNH SÁCH -->
+          <div>
+            <h4 class="footer-col-title">CHÍNH SÁCH</h4>
+            <ul class="footer-links">
+              <li><a href="#">Chính sách bảo mật</a></li>
+              <li><a href="index.html#dang-ky-tu-van">Hướng dẫn đăng ký khóa học</a></li>
+              <li><a href="#">Chính sách hoàn học phí</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: FANPAGE & MẠNG XÃ HỘI -->
+          <div>
+            <h4 class="footer-col-title">FANPAGE</h4>
+            <div class="fanpage-box" aria-label="Khung nhúng Fanpage"></div>
+
+            <h4 class="footer-social-title">MẠNG XÃ HỘI</h4>
+            <div class="footer-socials">
+              <a href="#" class="footer-social-link" aria-label="Facebook">
+                <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none;">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="Twitter">
+                <svg viewBox="0 0 24 24"><path d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165Z"/></svg>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="YouTube">
+                <svg viewBox="0 0 24 24"><path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42a2.5 2.5 0 0 0-1.76 1.77C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81ZM10 15V9l5.2 3-5.2 3Z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      Copyright ©2026 Ngonngu&amp;EQ. All Rights Reserved. Designed by Vicogroup
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastMessage" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

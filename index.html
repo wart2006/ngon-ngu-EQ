@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngôn ngữ và EQ — Cánh Cam Books</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================================================================
+       HEADER: TOP SEARCH BAR + MAIN NAVIGATION
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <form class="top-search" id="topSearchForm" role="search">
+          <input type="text" id="topSearchInput" placeholder="Từ khóa" aria-label="Tìm kiếm từ khóa" />
+          <button type="submit" aria-label="Tìm kiếm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="main-nav-bar">
+      <div class="container main-nav-inner">
+        <!-- Logo Ngôn ngữ và EQ -->
+        <a href="index.html" class="brand-logo" aria-label="Ngôn ngữ và EQ - Trang chủ">
+          <img src="cv/b230368378b4f208b06db3b760604583f6f085f3.png" alt="Ngôn ngữ và EQ" />
+        </a>
+
+        <!-- Navigation Menu -->
+        <nav aria-label="Điều hướng chính">
+          <ul class="nav-menu" id="mainNavMenu">
+            <li class="nav-item">
+              <a href="gioi-thieu.html" class="nav-link">
+                Về chúng tôi
+                <svg class="nav-caret" viewBox="0 0 10 6"><polygon points="0,0 10,0 5,6"/></svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="chuong-trinh-hoc.html" class="nav-link">
+                Chương trình học
+                <svg class="nav-caret" viewBox="0 0 10 6"><polygon points="0,0 10,0 5,6"/></svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="luyen-thi.html" class="nav-link">
+                Luyện thi
+                <svg class="nav-caret" viewBox="0 0 10 6"><polygon points="0,0 10,0 5,6"/></svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="lich-khai-giang.html" class="nav-link">Lịch khai giảng</a>
+            </li>
+            <li class="nav-item">
+              <a href="goc-hoc-tap.html" class="nav-link">Góc học tập</a>
+            </li>
+            <li class="nav-item">
+              <a href="lien-he.html" class="nav-link">Liên hệ</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Header CTA -->
+        <a href="#dang-ky-tu-van" class="btn-header-cta">Đăng ký tư vấn</a>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Mở menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================================================================
+         HERO BANNER
+         ================================================================== -->
+    <section class="hero-section" aria-label="Banner chính">
+      <div class="hero-banner">
+        <img src="cv/40888373a74189a3c03f11caf06b06617c1c5b0a.png" alt="Để con giỏi ngôn ngữ, giàu cảm xúc và tự tin là chính mình" />
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         COURSE SEARCH BAR
+         ================================================================== -->
+    <section class="course-search-section">
+      <div class="container">
+        <form class="course-search-box" id="courseFilterForm">
+          <p class="course-search-intro">
+            Tìm các khóa học phù hợp với bạn và giúp con đường học vấn của bạn thành công
+          </p>
+
+          <div class="course-search-controls">
+            <!-- Lớp học -->
+            <div class="pill-select-wrap">
+              <span class="pill-select-icon" aria-hidden="true">
+                <!-- Open Book Icon -->
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a2 2 0 0 1 2 2v14.5a1.5 1.5 0 0 0-1.5-1.5H4.5A2.5 2.5 0 0 0 2 20.5V5.5Z"/>
+                  <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H14a2 2 0 0 0-2 2v14.5a1.5 1.5 0 0 1 1.5-1.5h6a2.5 2.5 0 0 1 2.5 2.5V5.5Z"/>
+                  <line x1="5.5" y1="8" x2="9" y2="8"/>
+                  <line x1="5.5" y1="11.5" x2="9" y2="11.5"/>
+                  <line x1="15" y1="8" x2="18.5" y2="8"/>
+                  <line x1="15" y1="11.5" x2="18.5" y2="11.5"/>
+                </svg>
+              </span>
+              <select id="filterGrade" aria-label="Chọn lớp học">
+                <option value="">Lớp học</option>
+                <option value="tieuhoc">Tiểu học (Lớp 1 - 5)</option>
+                <option value="thcs">THCS (Lớp 6 - 9)</option>
+                <option value="thpt">THPT (Lớp 10 - 12)</option>
+              </select>
+              <span class="pill-select-chevron yellow" aria-hidden="true">
+                <svg width="11" height="7" viewBox="0 0 12 7" fill="currentColor">
+                  <polygon points="0,0 12,0 6,7"/>
+                </svg>
+              </span>
+            </div>
+
+            <!-- Môn học -->
+            <div class="pill-select-wrap">
+              <span class="pill-select-icon" aria-hidden="true">
+                <!-- Notepad / Subject Edit Icon -->
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6"/>
+                  <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5Z"/>
+                  <line x1="7" y1="9" x2="10" y2="9"/>
+                  <line x1="7" y1="13" x2="8.5" y2="13"/>
+                </svg>
+              </span>
+              <select id="filterSubject" aria-label="Chọn môn học">
+                <option value="">Môn học</option>
+                <option value="nguvan">Ngữ văn &amp; Đọc hiểu</option>
+                <option value="eq">Kỹ năng giao tiếp &amp; EQ</option>
+                <option value="luyenthi">Ôn thi chuyển cấp</option>
+              </select>
+              <span class="pill-select-chevron yellow" aria-hidden="true">
+                <svg width="11" height="7" viewBox="0 0 12 7" fill="currentColor">
+                  <polygon points="0,0 12,0 6,7"/>
+                </svg>
+              </span>
+            </div>
+
+            <button type="submit" class="btn-search-yellow">Tìm kiếm</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         LỊCH KHAI GIẢNG KHÓA HỌC MỚI BANNER
+         ================================================================== -->
+    <section class="schedule-banner-section" id="lich-khai-giang">
+      <div class="schedule-banner-wrap">
+        <img class="schedule-banner-bg" src="cv/eb6ed5c24b1cb02222f7dfb7ecd0909172ca4f22.png" alt="Lịch khai giảng khóa học mới" />
+        <div class="schedule-banner-overlay">
+          <div class="schedule-banner-content">
+            <h2 class="schedule-banner-title">Lịch khai giảng khóa học mới</h2>
+            <div class="schedule-banner-cta">
+              <a href="lich-khai-giang.html" class="btn-schedule-detail">
+                Xem chi tiết
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="13 6 19 12 13 18"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         CHƯƠNG TRÌNH HỌC
+         ================================================================== -->
+    <section class="section-block" id="chuong-trinh-hoc">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">CHƯƠNG TRÌNH HỌC</h2>
+            <p class="section-subtitle">
+              Chương trình học đa dạng, giúp bạn dễ dàng tiếp cận và nâng cao khả năng ngôn ngữ theo từng độ tuổi và phong cách học tập cá nhân.
+            </p>
+          </div>
+          <a href="chuong-trinh-hoc.html" class="btn-view-all">XEM TẤT CẢ</a>
+        </div>
+
+        <div class="carousel-shell" data-carousel="courses">
+          <button class="carousel-arrow prev" aria-label="Khóa học trước">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="cards-grid-3 carousel-track">
+            <!-- Card 1: Tiểu học -->
+            <article class="course-card theme-yellow" data-grade="tieuhoc">
+              <div class="course-card-thumb">
+                <img src="cv/0b837f99f8a025d17427dd727139b0db1395973b.png" alt="Tiểu học - Ôn thi chuyên cấp lớp 5 lên 6" />
+              </div>
+              <div class="course-card-body">
+                <span class="course-badge">Tiểu học</span>
+                <h3 class="course-title">Ôn thi chuyên cấp lớp 5 lên 6</h3>
+                <ul class="course-features">
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                </ul>
+                <a href="#dang-ky-tu-van" class="card-detail-link">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 2: THCS -->
+            <article class="course-card theme-green" data-grade="thcs">
+              <div class="course-card-thumb">
+                <img src="cv/6c58de66631a3053d8f46fe9e5e9be687ac9a6d7.png" alt="THCS - Ôn thi chuyên cấp lớp 5 lên 6" />
+              </div>
+              <div class="course-card-body">
+                <span class="course-badge">THCS</span>
+                <h3 class="course-title">Ôn thi chuyên cấp lớp 5 lên 6</h3>
+                <ul class="course-features">
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                </ul>
+                <a href="#dang-ky-tu-van" class="card-detail-link">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 3: THPT -->
+            <article class="course-card theme-blue" data-grade="thpt">
+              <div class="course-card-thumb">
+                <img src="cv/8c38dbe13350417204f7ff71af59a18e82f4f6fe.png" alt="THPT - Ôn thi chuyên cấp lớp 5 lên 6" />
+              </div>
+              <div class="course-card-body">
+                <span class="course-badge">THPT</span>
+                <h3 class="course-title">Ôn thi chuyên cấp lớp 5 lên 6</h3>
+                <ul class="course-features">
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                </ul>
+                <a href="#dang-ky-tu-van" class="card-detail-link">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" aria-label="Khóa học tiếp theo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         CHINH PHỤC MỌI KỲ THI
+         ================================================================== -->
+    <section class="section-block" id="chinh-phuc-ky-thi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">CHINH PHỤC MỌI KỲ THI</h2>
+            <p class="section-subtitle">
+              Chương trình học đa dạng, giúp bạn dễ dàng tiếp cận và nâng cao khả năng ngôn ngữ theo từng độ tuổi và phong cách học tập cá nhân.
+            </p>
+          </div>
+          <a href="luyen-thi.html" class="btn-view-all">XEM TẤT CẢ</a>
+        </div>
+
+        <div class="carousel-shell" data-carousel="exams">
+          <button class="carousel-arrow prev" aria-label="Kỳ thi trước">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="cards-grid-3 carousel-track">
+            <!-- Card 1: Tiểu học -->
+            <article class="course-card theme-yellow" data-grade="tieuhoc">
+              <div class="course-card-thumb">
+                <img src="cv/0b837f99f8a025d17427dd727139b0db1395973b.png" alt="Tiểu học - Ôn thi chuyên cấp lớp 5 lên 6" />
+              </div>
+              <div class="course-card-body">
+                <span class="course-badge">Tiểu học</span>
+                <h3 class="course-title">Ôn thi chuyên cấp lớp 5 lên 6</h3>
+                <ul class="course-features">
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                </ul>
+                <a href="#dang-ky-tu-van" class="card-detail-link">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 2: THCS -->
+            <article class="course-card theme-green" data-grade="thcs">
+              <div class="course-card-thumb">
+                <img src="cv/6c58de66631a3053d8f46fe9e5e9be687ac9a6d7.png" alt="THCS - Ôn thi chuyên cấp lớp 5 lên 6" />
+              </div>
+              <div class="course-card-body">
+                <span class="course-badge">THCS</span>
+                <h3 class="course-title">Ôn thi chuyên cấp lớp 5 lên 6</h3>
+                <ul class="course-features">
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                </ul>
+                <a href="#dang-ky-tu-van" class="card-detail-link">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 3: THPT -->
+            <article class="course-card theme-blue" data-grade="thpt">
+              <div class="course-card-thumb">
+                <img src="cv/8c38dbe13350417204f7ff71af59a18e82f4f6fe.png" alt="THPT - Ôn thi chuyên cấp lớp 5 lên 6" />
+              </div>
+              <div class="course-card-body">
+                <span class="course-badge">THPT</span>
+                <h3 class="course-title">Ôn thi chuyên cấp lớp 5 lên 6</h3>
+                <ul class="course-features">
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                  <li>
+                    <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor"><circle cx="10" cy="10" r="9"/><path d="M6.2 10.3l2.5 2.5 5.2-5.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Nâng cao năng lực đọc hiểu</span>
+                  </li>
+                </ul>
+                <a href="#dang-ky-tu-van" class="card-detail-link">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" aria-label="Kỳ thi tiếp theo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         GÓC HỌC TẬP
+         ================================================================== -->
+    <section class="study-corner-section" id="goc-hoc-tap">
+      <div class="container">
+        <div class="study-corner-wrapper">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">GÓC HỌC TẬP</h2>
+              <p class="section-subtitle">Minh chứng giáo dục - Hành trình trưởng thành của con</p>
+            </div>
+            <a href="goc-hoc-tap.html" class="btn-view-all">XEM TẤT CẢ</a>
+          </div>
+
+          <div class="study-corner-grid">
+            <!-- Left 2x2 Small Cards -->
+            <div class="study-small-grid">
+              <article class="study-mini-card">
+                <div class="study-mini-thumb">
+                  <img src="cv/a6b997d616fadedf6149dfdce77347a0d5fa5965.png" alt="Học sinh thảo luận nhóm ngoài trời" />
+                </div>
+                <h3 class="study-mini-title">Lorem ipsum dolor sit amet, conse ctetur adipiscing elit</h3>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </article>
+
+              <article class="study-mini-card">
+                <div class="study-mini-thumb">
+                  <img src="cv/0b837f99f8a025d17427dd727139b0db1395973b.png" alt="Học sinh tiểu học giơ tay phát biểu" />
+                </div>
+                <h3 class="study-mini-title">Lorem ipsum dolor sit amet, conse ctetur adipiscing elit</h3>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </article>
+
+              <article class="study-mini-card">
+                <div class="study-mini-thumb">
+                  <img src="cv/6c58de66631a3053d8f46fe9e5e9be687ac9a6d7.png" alt="Luyện thi vào lớp 10" />
+                </div>
+                <h3 class="study-mini-title">Lorem ipsum dolor sit amet, conse ctetur adipiscing elit</h3>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </article>
+
+              <article class="study-mini-card">
+                <div class="study-mini-thumb">
+                  <img src="cv/4a022237323f11826230093e76af571b2a766df9.png" alt="Ngày hội học sinh" />
+                </div>
+                <h3 class="study-mini-title">Lorem ipsum dolor sit amet, conse ctetur adipiscing elit</h3>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </article>
+            </div>
+
+            <!-- Right Featured Video Panel: CHIA SẺ VÀ ĐỒNG HÀNH -->
+            <div class="study-featured-card">
+              <div class="share-box">
+                <div class="share-box-head">
+                  <h3 class="share-box-title">CHIA SẺ VÀ ĐỒNG HÀNH</h3>
+                  <a href="#cac-hoat-dong" class="share-view-all">
+                    Xem tất cả
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                  </a>
+                </div>
+                <p class="share-box-sub">Tự tin giao tiếp - Thấu hiểu bản thân - Lan tỏa yêu...</p>
+
+                <button type="button" class="video-thumb-btn" id="openVideoModal" aria-label="Phát video Chia sẻ và Đồng hành">
+                  <img src="cv/04ab57e5cbae3298563b97255470e000a60fb748.png" alt="Video Chia sẻ và Đồng hành" />
+                  <span class="video-play-circle">
+                    <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+                  </span>
+                </button>
+              </div>
+
+              <div class="featured-article-body">
+                <h4 class="featured-article-title">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
+                </h4>
+                <p class="featured-article-desc">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+                </p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         CÁC HOẠT ĐỘNG
+         ================================================================== -->
+    <section class="section-block" id="cac-hoat-dong">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">CÁC HOẠT ĐỘNG</h2>
+            <p class="section-subtitle">Minh chứng giáo dục - Nhìn hành trình trưởng thành của con</p>
+          </div>
+          <a href="#dang-ky-tu-van" class="btn-view-all">XEM TẤT CẢ</a>
+        </div>
+
+        <div class="carousel-shell" data-carousel="activities">
+          <button class="carousel-arrow prev" aria-label="Hoạt động trước">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="cards-grid-3 carousel-track">
+            <!-- Activity 1 -->
+            <article class="activity-card">
+              <div class="activity-thumb-wrap">
+                <img src="cv/04ab57e5cbae3298563b97255470e000a60fb748.png" alt="Hoạt động học ngôn ngữ giao tiếp" />
+                <span class="activity-date-pill">
+                  <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="4" width="16" height="14" rx="2.5" fill="#FDE7EF" stroke="#E91E63" stroke-width="1.3"/>
+                    <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h11A2.5 2.5 0 0 1 18 6.5V8.5H2V6.5Z" fill="#E91E63"/>
+                    <line x1="6" y1="2" x2="6" y2="5.2" stroke="#E91E63" stroke-width="1.6" stroke-linecap="round"/>
+                    <line x1="14" y1="2" x2="14" y2="5.2" stroke="#E91E63" stroke-width="1.6" stroke-linecap="round"/>
+                    <rect x="5" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="8.9" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="12.8" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="5" y="14" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="8.9" y="14" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                  </svg>
+                  <span>1/10/2026</span>
+                </span>
+              </div>
+              <div class="activity-body">
+                <h3 class="activity-title">Lorem ipsum dolor sit amet, con sectetur adi piscing elit, sed do eiusmod tempor</h3>
+                <p class="activity-desc">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc ididunt ut labore et dolore magna aliqua.</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Activity 2 -->
+            <article class="activity-card">
+              <div class="activity-thumb-wrap">
+                <img src="cv/dbd8a3a084e9378698543941cdca96a182c7ff91.png" alt="Hoạt động phát triển tư duy sáng tạo" />
+                <span class="activity-date-pill">
+                  <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="4" width="16" height="14" rx="2.5" fill="#FDE7EF" stroke="#E91E63" stroke-width="1.3"/>
+                    <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h11A2.5 2.5 0 0 1 18 6.5V8.5H2V6.5Z" fill="#E91E63"/>
+                    <line x1="6" y1="2" x2="6" y2="5.2" stroke="#E91E63" stroke-width="1.6" stroke-linecap="round"/>
+                    <line x1="14" y1="2" x2="14" y2="5.2" stroke="#E91E63" stroke-width="1.6" stroke-linecap="round"/>
+                    <rect x="5" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="8.9" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="12.8" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="5" y="14" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="8.9" y="14" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                  </svg>
+                  <span>1/10/2026</span>
+                </span>
+              </div>
+              <div class="activity-body">
+                <h3 class="activity-title">Lorem ipsum dolor sit amet, con sectetur adi piscing elit, sed do eiusmod tempor</h3>
+                <p class="activity-desc">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc ididunt ut labore et dolore magna aliqua.</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Activity 3 -->
+            <article class="activity-card">
+              <div class="activity-thumb-wrap">
+                <img src="cv/ec79bff07aca12470cd4ae1c0919dbf0a5929f69.png" alt="Hoạt động thực hành trí tuệ cảm xúc EQ" />
+                <span class="activity-date-pill">
+                  <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="4" width="16" height="14" rx="2.5" fill="#FDE7EF" stroke="#E91E63" stroke-width="1.3"/>
+                    <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h11A2.5 2.5 0 0 1 18 6.5V8.5H2V6.5Z" fill="#E91E63"/>
+                    <line x1="6" y1="2" x2="6" y2="5.2" stroke="#E91E63" stroke-width="1.6" stroke-linecap="round"/>
+                    <line x1="14" y1="2" x2="14" y2="5.2" stroke="#E91E63" stroke-width="1.6" stroke-linecap="round"/>
+                    <rect x="5" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="8.9" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="12.8" y="10.8" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="5" y="14" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                    <rect x="8.9" y="14" width="2.2" height="2" rx="0.4" fill="#E91E63"/>
+                  </svg>
+                  <span>1/10/2026</span>
+                </span>
+              </div>
+              <div class="activity-body">
+                <h3 class="activity-title">Lorem ipsum dolor sit amet, con sectetur adi piscing elit, sed do eiusmod tempor</h3>
+                <p class="activity-desc">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc ididunt ut labore et dolore magna aliqua.</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" aria-label="Hoạt động tiếp theo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         ĐỘI NGŨ GIÁO VIÊN
+         ================================================================== -->
+    <section class="teachers-section" id="doi-ngu-giao-vien">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">ĐỘI NGŨ GIÁO VIÊN</h2>
+            <p class="section-subtitle">Những người truyền cảm hứng cho thế hệ sau</p>
+          </div>
+          <a href="doi-ngu-giao-vien.html" class="btn-view-all">XEM TẤT CẢ</a>
+        </div>
+
+        <div class="carousel-shell" data-carousel="teachers">
+          <button class="carousel-arrow prev" aria-label="Giáo viên trước">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="teachers-grid-5 carousel-track">
+            <article class="teacher-card">
+              <div class="teacher-photo">
+                <img src="cv/5ec3040462824654f7a4ee4b77b710c1e301b7bf.png" alt="TS. Diệu Lan Hương" />
+              </div>
+              <div class="teacher-body">
+                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
+                <p class="teacher-role">Chủ nhiệm CLB</p>
+                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-photo">
+                <img src="cv/55d3b703d40b1a816eb87db47faf2c064fcde7fb.png" alt="TS. Diệu Lan Hương" />
+              </div>
+              <div class="teacher-body">
+                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
+                <p class="teacher-role">Chủ nhiệm CLB</p>
+                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-photo">
+                <img src="cv/75e2a39460101986f460e5b0f5d18eba77b5cf62.png" alt="TS. Diệu Lan Hương" />
+              </div>
+              <div class="teacher-body">
+                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
+                <p class="teacher-role">Chủ nhiệm CLB</p>
+                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-photo">
+                <img src="cv/83461e6848fa2bd6e2725bd5901506b347a2ea15.png" alt="TS. Diệu Lan Hương" />
+              </div>
+              <div class="teacher-body">
+                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
+                <p class="teacher-role">Chủ nhiệm CLB</p>
+                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-photo">
+                <img src="cv/f3c9011f34aa9e8de24679c69da31e53e8c7baf9.png" alt="TS. Diệu Lan Hương" />
+              </div>
+              <div class="teacher-body">
+                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
+                <p class="teacher-role">Chủ nhiệm CLB</p>
+                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
+                <a href="#dang-ky-tu-van" class="study-link-sky">
+                  Xem chi tiết
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" aria-label="Giáo viên tiếp theo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         BẮT ĐẦU TỪ VIỆC HIỂU CON (ĐĂNG KÝ TƯ VẤN & TƯ VẤN NHANH)
+         ================================================================== -->
+    <section class="consult-section" id="dang-ky-tu-van">
+      <div class="container">
+        <div class="consult-head">
+          <h2 class="consult-title">BẮT ĐẦU TỪ VIỆC HIỂU CON</h2>
+          <p class="consult-subtitle">
+            Mỗi học sinh có một điểm mạnh, một nhu cầu và một hành trình riêng. Hãy để chúng tôi cùng gia đình tìm chương trình phù hợp
+          </p>
+        </div>
+
+        <div class="consult-grid">
+          <!-- Left Form Card -->
+          <div class="consult-card">
+            <h3 class="consult-card-title">ĐĂNG KÝ NHẬN TƯ VẤN</h3>
+            <form class="consult-form" id="consultForm">
+              <input type="text" class="consult-input" name="fullname" placeholder="Họ và tên*" required />
+              <input type="tel" class="consult-input" name="phone" placeholder="Điện thoại*" required />
+              <input type="email" class="consult-input" name="email" placeholder="Email*" required />
+
+              <div class="consult-row-2">
+                <div class="consult-select-wrap">
+                  <select name="grade" required aria-label="Lớp học">
+                    <option value="">Lớp học*</option>
+                    <option value="Tiểu học">Tiểu học</option>
+                    <option value="THCS">THCS</option>
+                    <option value="THPT">THPT</option>
+                  </select>
+                  <span class="pill-select-chevron sky" aria-hidden="true">
+                    <svg width="11" height="7" viewBox="0 0 12 7" fill="currentColor">
+                      <polygon points="0,0 12,0 6,7"/>
+                    </svg>
+                  </span>
+                </div>
+
+                <div class="consult-select-wrap">
+                  <select name="subject" required aria-label="Môn học">
+                    <option value="">Môn học*</option>
+                    <option value="Ngữ văn & Đọc hiểu">Ngữ văn &amp; Đọc hiểu</option>
+                    <option value="Kỹ năng EQ">Kỹ năng giao tiếp &amp; EQ</option>
+                    <option value="Luyện thi chuyển cấp">Luyện thi chuyển cấp</option>
+                  </select>
+                  <span class="pill-select-chevron sky" aria-hidden="true">
+                    <svg width="11" height="7" viewBox="0 0 12 7" fill="currentColor">
+                      <polygon points="0,0 12,0 6,7"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+
+              <textarea class="consult-textarea" name="message" placeholder="Nội dung cần tư vấn"></textarea>
+
+              <button type="submit" class="btn-consult-submit">TƯ VẤN NGAY</button>
+            </form>
+          </div>
+
+          <!-- Right Quick Contact Card -->
+          <div class="consult-card quick-contact-card">
+            <a href="https://m.me/" target="_blank" rel="noopener" class="social-cta-btn messenger">
+              <span>MESSENGER</span>
+              <span class="social-cta-icon" aria-hidden="true">
+                <!-- Solid Paper Plane Icon matching screenshot -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21.426 2.574a1 1 0 0 0-1.036-.234L2.68 9.04a1 1 0 0 0 .06 1.884l6.584 2.195 2.195 6.584a1 1 0 0 0 1.884.06l6.7-17.71a1 1 0 0 0-.677-1.479ZM10.45 12.14l6.94-5.22-4.88 7.28-2.06-2.06Z"/>
+                </svg>
+              </span>
+            </a>
+
+            <a href="https://zalo.me/" target="_blank" rel="noopener" class="social-cta-btn zalo">
+              <span>ZALO</span>
+              <span class="social-cta-icon" aria-hidden="true">
+                <!-- Solid Paper Plane Icon matching screenshot -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21.426 2.574a1 1 0 0 0-1.036-.234L2.68 9.04a1 1 0 0 0 .06 1.884l6.584 2.195 2.195 6.584a1 1 0 0 0 1.884.06l6.7-17.71a1 1 0 0 0-.677-1.479ZM10.45 12.14l6.94-5.22-4.88 7.28-2.06-2.06Z"/>
+                </svg>
+              </span>
+            </a>
+
+            <div class="quick-divider"></div>
+
+            <h3 class="quick-title">TƯ VẤN NHANH</h3>
+
+            <a href="tel:0123456789" class="hotline-pill">0123.456.789</a>
+            <a href="tel:0123987000" class="hotline-pill">0123.987.000</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER WITH LAYERED WAVES
+       ==================================================================== -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-wave-wrap" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Soft light blue shadow wave behind -->
+        <path d="M0,45 C220,0 480,10 740,42 C1020,76 1240,70 1440,34 L1440,120 L0,120 Z" fill="#DDF3FD"/>
+        <!-- Main bright sky blue wave -->
+        <path d="M0,44 C210,4 430,22 680,52 C950,84 1210,76 1440,44 L1440,120 L0,120 Z" fill="#00A4EB"/>
+        <!-- Delicate crisp white sweeping accent curve -->
+        <path d="M0,78 C210,12 430,24 680,68 C940,114 1200,96 1440,56" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Column 1: Logo & Company Info -->
+          <div>
+            <div class="footer-logo-wrap">
+              <!-- Cánh Cam Books Custom SVG Logo matching screenshot -->
+              <svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="camGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FF5722"/>
+                    <stop offset="55%" stop-color="#FF7A00"/>
+                    <stop offset="100%" stop-color="#FF3D00"/>
+                  </linearGradient>
+                </defs>
+                <!-- Orange-red C-ring mark -->
+                <path d="M44 17 A21 21 0 1 0 44 47 L37 40 A11 11 0 1 1 37 24 Z" fill="url(#camGrad)"/>
+                <!-- Inner blue swirl / dot accent -->
+                <circle cx="29" cy="32" r="8" fill="#1C3D6E"/>
+                <circle cx="32" cy="30" r="4" fill="#00C4FF"/>
+                <circle cx="15" cy="23" r="2.2" fill="#FFF"/>
+                <circle cx="15" cy="41" r="2.2" fill="#FFF"/>
+                <!-- Brand Title -->
+                <text x="58" y="34" font-family="'Be Vietnam Pro', sans-serif" font-size="22" font-weight="800" fill="#14325B">Cánh Cam</text>
+                <text x="174" y="34" font-family="'Be Vietnam Pro', sans-serif" font-size="18" font-weight="500" fill="#1B4374">Books</text>
+                <!-- Slogan -->
+                <text x="59" y="53" font-family="'Be Vietnam Pro', sans-serif" font-size="12.5" font-weight="700" fill="#FF7E00">Yêu Văn - Hiểu Văn - Giỏi Văn</text>
+              </svg>
+            </div>
+
+            <h3 class="footer-company-name">CÔNG TY CỔ PHẦN SÁCH<br />CÁNH CAM</h3>
+            <p class="footer-mst">MST: 0110896942</p>
+
+            <ul class="footer-contact-list">
+              <li>
+                <!-- Paper-plane / Navigation Arrow icon -->
+                <svg viewBox="0 0 24 24"><path d="M21 3L3 10.5l7.5 2.5L13 20.5 21 3z"/></svg>
+                <span><strong>Địa chỉ:</strong> Lô 2, số 35 Lê Văn Thiêm, Phường Thanh Xuân, Thành phố Hà Nội.</span>
+              </li>
+              <li>
+                <!-- Solid Phone icon -->
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.58 1 1 0 0 1-.25 1.01l-2.2 2.2Z"/></svg>
+                <span><strong>Hotline:</strong> 0812 034 714</span>
+              </li>
+              <li>
+                <!-- Solid Envelope icon -->
+                <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5.1 8-5.1V7H4Zm0 2.75V17h16V9.75l-7.47 4.76a1 1 0 0 1-1.06 0L4 9.75Z"/></svg>
+                <span><strong>Email:</strong> canhcambooks.com@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: LINK NHANH -->
+          <div>
+            <h4 class="footer-col-title">LINK NHANH</h4>
+            <ul class="footer-links">
+              <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+              <li><a href="#cac-hoat-dong">Cơ sở vật chất</a></li>
+              <li><a href="#goc-hoc-tap">Tin tức &amp; Sự kiện</a></li>
+              <li><a href="#dang-ky-tu-van">Liên hệ</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: CHÍNH SÁCH -->
+          <div>
+            <h4 class="footer-col-title">CHÍNH SÁCH</h4>
+            <ul class="footer-links">
+              <li><a href="#">Chính sách bảo mật</a></li>
+              <li><a href="#dang-ky-tu-van">Hướng dẫn đăng ký khóa học</a></li>
+              <li><a href="#">Chính sách hoàn học phí</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: FANPAGE & MẠNG XÃ HỘI -->
+          <div>
+            <h4 class="footer-col-title">FANPAGE</h4>
+            <div class="fanpage-box" aria-label="Khung nhúng Fanpage"></div>
+
+            <h4 class="footer-social-title">MẠNG XÃ HỘI</h4>
+            <div class="footer-socials">
+              <!-- Facebook -->
+              <a href="#" class="footer-social-link" aria-label="Facebook">
+                <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg>
+              </a>
+              <!-- Instagram -->
+              <a href="#" class="footer-social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none;">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+              <!-- Twitter -->
+              <a href="#" class="footer-social-link" aria-label="Twitter">
+                <svg viewBox="0 0 24 24"><path d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165Z"/></svg>
+              </a>
+              <!-- YouTube -->
+              <a href="#" class="footer-social-link" aria-label="YouTube">
+                <svg viewBox="0 0 24 24"><path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42a2.5 2.5 0 0 0-1.76 1.77C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81ZM10 15V9l5.2 3-5.2 3Z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      Copyright ©2026 Ngonngu&amp;EQ. All Rights Reserved. Designed by Vicogroup
+    </div>
+  </footer>
+
+  <!-- Video Preview Modal -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="videoModalTitle">Chia sẻ và Đồng hành — Ngôn ngữ &amp; EQ</h3>
+        <button type="button" class="modal-close" id="closeVideoModal" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img src="cv/04ab57e5cbae3298563b97255470e000a60fb748.png" alt="Video giới thiệu lớp học Ngôn ngữ và EQ" />
+        <p>Tự tin giao tiếp - Thấu hiểu bản thân - Lan tỏa yêu thương. Khám phá không gian học tập truyền cảm hứng tại Cánh Cam Books dành cho học sinh các cấp Tiểu học, THCS và THPT.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastMessage" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
