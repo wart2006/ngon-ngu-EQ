@@ -3,19 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tìm hiểu triết lý giáo dục Nhân văn – Thân thiện – Hiện đại và hành trình nuôi dưỡng năng lực ngôn ngữ, tư duy và trí tuệ cảm xúc tại Cánh Cam Books." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="Giới thiệu — Ngôn ngữ và EQ | Cánh Cam Books" />
+  <meta property="og:description" content="Tìm hiểu triết lý giáo dục Nhân văn – Thân thiện – Hiện đại và hành trình nuôi dưỡng năng lực ngôn ngữ, tư duy và trí tuệ cảm xúc tại Cánh Cam Books." />
+  <meta property="og:image" content="https://canhcambooks.edu.vn/cv/7f1325906af4493b60f3f36af7b4d71a631df53f.png" />
+  <!-- @seo:meta:start -->
+  <link rel="canonical" href="https://canhcambooks.edu.vn/gioi-thieu.html" />
+  <meta property="og:url" content="https://canhcambooks.edu.vn/gioi-thieu.html" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"CLB Ngôn ngữ và EQ — Cánh Cam Books","url":"https://canhcambooks.edu.vn/","logo":"https://canhcambooks.edu.vn/cv/b230368378b4f208b06db3b760604583f6f085f3.png","telephone":"+84-812-034-714","email":"canhcambooks.com@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Lô 2, số 35 Lê Văn Thiêm, Phường Thanh Xuân","addressLocality":"Hà Nội","addressCountry":"VN"}}</script>
+  <!-- @seo:meta:end -->
   <title>Giới thiệu — Ngôn ngữ và EQ | Cánh Cam Books</title>
   <link rel="icon" type="image/png" href="cv/favicon.png" />
   <link rel="apple-touch-icon" href="cv/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+  <a href="#mainContent" class="skip-link">Chuyển tới nội dung chính</a>
 
   <!-- ====================================================================
        HEADER: TOP SEARCH BAR + MAIN NAVIGATION
        ==================================================================== -->
+  <!-- @partial:header:start -->
   <header class="site-header">
     <div class="top-bar">
       <div class="container top-bar-inner">
@@ -35,35 +48,51 @@
       <div class="container main-nav-inner">
         <!-- Logo Ngôn ngữ và EQ -->
         <a href="index.html" class="brand-logo" aria-label="Ngôn ngữ và EQ - Trang chủ">
-          <img src="cv/b230368378b4f208b06db3b760604583f6f085f3.png" alt="Ngôn ngữ và EQ" />
+          <img data-cms="global.logo" src="cv/b230368378b4f208b06db3b760604583f6f085f3.png" alt="Ngôn ngữ và EQ" />
         </a>
 
         <!-- Navigation Menu -->
         <nav aria-label="Điều hướng chính">
           <ul class="nav-menu" id="mainNavMenu">
-            <li class="nav-item">
-              <a href="gioi-thieu.html" class="nav-link active">Về chúng tôi</a>
+            <li class="nav-item has-dropdown">
+              <a href="gioi-thieu.html" class="nav-link active" aria-current="page" data-nav-key="about">Về chúng tôi</a>
+              <div class="nav-submenu">
+                <a href="gioi-thieu.html">Giới thiệu</a>
+                <a href="doi-ngu-giao-vien.html">Đội ngũ giáo viên</a>
+              </div>
+            </li>
+            <li class="nav-item has-dropdown">
+              <a href="chuong-trinh-hoc.html" class="nav-link" data-nav-key="programs">Chương trình học</a>
+              <div class="nav-submenu">
+                <a href="tieu-hoc.html">Tiểu học</a>
+                <a href="thcs.html">THCS</a>
+                <a href="thpt.html">THPT</a>
+              </div>
             </li>
             <li class="nav-item">
-              <a href="chuong-trinh-hoc.html" class="nav-link">Chương trình học</a>
+              <a href="luyen-thi.html" class="nav-link" data-nav-key="luyen-thi">Luyện thi</a>
             </li>
             <li class="nav-item">
-              <a href="luyen-thi.html" class="nav-link">Luyện thi</a>
+              <a href="lich-khai-giang.html" class="nav-link" data-nav-key="lich-khai-giang">Lịch khai giảng</a>
+            </li>
+            <li class="nav-item has-dropdown">
+              <a href="goc-hoc-tap.html" class="nav-link" data-nav-key="goc-hoc-tap">Góc học tập</a>
+              <div class="nav-submenu">
+                <a href="goc-hoc-tap.html">Tổng quan Góc học tập</a>
+                <a href="de-thi.html">Đề thi và đáp án</a>
+                <a href="de-thi.html?cap=tieu-hoc">Đề thi Tiểu học</a>
+                <a href="de-thi.html?cap=thcs">Đề thi Cấp 2 (THCS)</a>
+                <a href="de-thi.html?cap=thpt">Đề thi Cấp 3 (THPT)</a>
+              </div>
             </li>
             <li class="nav-item">
-              <a href="lich-khai-giang.html" class="nav-link">Lịch khai giảng</a>
-            </li>
-            <li class="nav-item">
-              <a href="goc-hoc-tap.html" class="nav-link">Góc học tập</a>
-            </li>
-            <li class="nav-item">
-              <a href="lien-he.html" class="nav-link">Liên hệ</a>
+              <a href="lien-he.html" class="nav-link" data-nav-key="lien-he">Liên hệ</a>
             </li>
           </ul>
         </nav>
 
         <!-- Header CTA -->
-        <a href="index.html#dang-ky-tu-van" class="btn-header-cta">Đăng ký tư vấn</a>
+        <a data-cms="global.header_cta" href="lien-he.html" class="btn-header-cta">Đăng ký tư vấn</a>
 
         <!-- Mobile Menu Button -->
         <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Mở menu">
@@ -76,14 +105,16 @@
       </div>
     </div>
   </header>
+  <!-- @partial:header:end -->
 
-  <main>
+  <main id="mainContent">
+    <h1 class="sr-only">Giới thiệu Câu lạc bộ Ngôn ngữ và EQ — Cánh Cam Books</h1>
     <!-- ==================================================================
          HERO BANNER: TRIẾT LÝ GIÁO DỤC
          ================================================================== -->
     <section class="hero-section" aria-label="Triết lý giáo dục">
       <div class="hero-banner">
-        <img src="cv/7f1325906af4493b60f3f36af7b4d71a631df53f.png" alt="Triết lý giáo dục - Nuôi dưỡng ngôn ngữ, Thức tỉnh cảm xúc, Kiến tạo tương lai" />
+        <img data-cms="about.hero_img" src="cv/7f1325906af4493b60f3f36af7b4d71a631df53f.png" alt="Triết lý giáo dục - Nuôi dưỡng ngôn ngữ, Thức tỉnh cảm xúc, Kiến tạo tương lai" />
       </div>
     </section>
 
@@ -93,8 +124,8 @@
     <section class="identity-section" id="ban-sac">
       <div class="container">
         <div class="about-center-head">
-          <h2 class="section-title">BẢN SẮC CỦA NGÔN NGỮ VÀ EQ</h2>
-          <p class="about-center-subtitle">
+          <h2 data-cms="about.identity_title" class="section-title">BẢN SẮC CỦA NGÔN NGỮ VÀ EQ</h2>
+          <p data-cms="about.identity_subtitle" class="about-center-subtitle">
             Chúng tôi luôn kiên định với ba giá trị cốt lõi: Nhân văn - Thân thiện - Hiện đại. để mỗi học sinh được phát triển toàn diện về trí thức, cảm xúc và nhân cách
           </p>
         </div>
@@ -108,8 +139,8 @@
                 <path d="M12 5.4C10.5 4.3 8.5 3.8 6 3.8c-1.4 0-2.7.2-3.5.5-.6.2-1 .8-1 1.4v12.2c0 .9.8 1.6 1.7 1.4 1-.2 2.1-.3 3.2-.3 2.1 0 3.9.5 5 1.3V5.4Zm1.5 14.9c1.1-.8 2.9-1.3 5-1.3 1.1 0 2.2.1 3.2.3.9.2 1.7-.5 1.7-1.4V5.7c0-.6-.4-1.2-1-1.4-.8-.3-2.1-.5-3.5-.5-2.5 0-4.5.5-5.4 1.6v14.9Z"/>
               </svg>
             </div>
-            <h3 class="identity-card-title">NHÂN VĂN</h3>
-            <p class="identity-card-desc">
+            <h3 data-cms="about.pillar_1_title" class="identity-card-title">NHÂN VĂN</h3>
+            <p data-cms="about.pillar_1_desc" class="identity-card-desc">
               Lấy con người làm trung tâm, nuôi dưỡng tâm hồn, nhân cách và những giá trị tốt đẹp trong mỗi học sinh
             </p>
           </article>
@@ -127,8 +158,8 @@
                 <path d="M19 18c0-1.1-.2-2.1-.6-3 2.1.1 3.6 1.6 3.6 3.5v.5h-3v-1Z"/>
               </svg>
             </div>
-            <h3 class="identity-card-title">THÂN THIỆN</h3>
-            <p class="identity-card-desc">
+            <h3 data-cms="about.pillar_2_title" class="identity-card-title">THÂN THIỆN</h3>
+            <p data-cms="about.pillar_2_desc" class="identity-card-desc">
               Xây dựng môi trường học tập yêu thương, tôn trọng, lắng nghe và khuyến khích mỗi cá nhân tự tin phát triển.
             </p>
           </article>
@@ -148,8 +179,8 @@
                 <path d="M17.8 4.1 18.9 5.2 17.2 6.9 16.1 5.8Z"/>
               </svg>
             </div>
-            <h3 class="identity-card-title">HIỆN ĐẠI</h3>
-            <p class="identity-card-desc">
+            <h3 data-cms="about.pillar_3_title" class="identity-card-title">HIỆN ĐẠI</h3>
+            <p data-cms="about.pillar_3_desc" class="identity-card-desc">
               Đổi mới tư duy, phương pháp và công nghệ giáo dục, khơi mở tiềm năng, phát triển năng lực để học sinh thích ứng với tương lai
             </p>
           </article>
@@ -165,7 +196,7 @@
         <div class="method-grid">
           <div class="method-content">
             <p class="about-script-eyebrow">Phương pháp giáo dục</p>
-            <h2 class="about-block-heading">Học để hiểu, trải nghiệm để trưởng thành</h2>
+            <h2 data-cms="about.method_heading" class="about-block-heading">Học để hiểu, trải nghiệm để trưởng thành</h2>
             <p class="about-block-text">
               Chúng tôi áp dụng phương pháp giáo dục tích cực, kết hợp giữa ngôn ngữ - tư duy - cảm xúc - trải nghiệm thực tế, giúp học sinh không chỉ học tốt mà còn biết sống đẹp, sống có trách nhiệm.
             </p>
@@ -211,7 +242,7 @@
           </div>
 
           <div class="method-visual">
-            <img src="cv/ca62ef5180d50b555295e9881bc2a3016d8bc679.png" alt="Giáo dục không phải là đổ đầy một chiếc bình, mà là thắp sáng một ngọn lửa - Cùng con kiến tạo tương lai" />
+            <img data-cms="about.mid_banner_img" src="cv/ca62ef5180d50b555295e9881bc2a3016d8bc679.png" alt="Giáo dục không phải là đổ đầy một chiếc bình, mà là thắp sáng một ngọn lửa - Cùng con kiến tạo tương lai" />
           </div>
         </div>
       </div>
@@ -225,7 +256,7 @@
         <div class="belief-grid">
           <div class="belief-content">
             <p class="about-script-eyebrow">Chúng tôi tin rằng....</p>
-            <h2 class="about-block-heading">Giá trị thật tạo nên sự khác biệt</h2>
+            <h2 data-cms="about.value_heading" class="about-block-heading">Giá trị thật tạo nên sự khác biệt</h2>
             <p class="about-block-text">
               Từ những bài học nhỏ nhất về ngôn ngữ, chúng tôi giúp học sinh hình thành tư duy độc lập, khả năng diễn đạt và sự thấu cảm. Đó là nền tảng để các em tự tin bước vào tương lai, không chỉ với kiến thức mà còn với trái tim ấm áp và trí tuệ cảm xúc.
             </p>
@@ -252,14 +283,14 @@
 
           <div class="founder-quote-card">
             <div class="founder-photo-wrap">
-              <img src="cv/f3c9011f34aa9e8de24679c69da31e53e8c7baf9.png" alt="TS. Diệu Lan Phương - Chủ nhiệm Câu lạc bộ Ngôn ngữ &amp; EQ" />
+              <img data-cms="about.founder_img" src="cv/f3c9011f34aa9e8de24679c69da31e53e8c7baf9.png" alt="TS. Diệu Lan Phương - Chủ nhiệm Câu lạc bộ Ngôn ngữ &amp; EQ" />
             </div>
             <div class="founder-quote-body">
-              <blockquote class="founder-quote-text">
+              <blockquote data-cms="about.founder_quote" class="founder-quote-text">
                 “Mỗi đứa trẻ đều có những tiềm năng riêng và nhiệm vụ của người thầy là giúp các em khám phá, nuôi dưỡng và tỏa sáng”
               </blockquote>
               <div class="founder-meta">
-                <h3 class="founder-name">TS. Diệu Lan Phương</h3>
+                <h3 data-cms="about.founder_name" class="founder-name">TS. Diệu Lan Phương</h3>
                 <p class="founder-role">Chủ nhiệm Câu lạc bộ<br />Ngôn ngữ &amp; EQ</p>
               </div>
             </div>
@@ -288,13 +319,13 @@
           <div class="teachers-grid-5 carousel-track">
             <article class="teacher-card">
               <div class="teacher-photo">
-                <img src="cv/5ec3040462824654f7a4ee4b77b710c1e301b7bf.png" alt="TS. Diệu Lan Hương" />
+                <img data-cms="teacher.1.photo" src="cv/5ec3040462824654f7a4ee4b77b710c1e301b7bf.png" alt="ThS. Nguyễn Minh Anh" />
               </div>
               <div class="teacher-body">
-                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
-                <p class="teacher-role">Chủ nhiệm CLB</p>
-                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
-                <a href="index.html#dang-ky-tu-van" class="study-link-sky">
+                <h3 data-cms="teacher.1.name" class="teacher-name">ThS. Nguyễn Minh Anh</h3>
+                <p data-cms="teacher.1.role" class="teacher-role">GV Ngôn ngữ &amp; Đọc hiểu Tiểu học</p>
+                <p data-cms="teacher.1.summary" class="teacher-bio">Chuyên gia phát triển năng lực đọc hiểu, viết sáng tạo và rèn luyện sự tự tin giao tiếp cho học sinh Tiểu học.</p>
+                <a href="chi-tiet-giao-vien.html?id=1" class="study-link-sky">
                   Xem chi tiết
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
                 </a>
@@ -303,13 +334,13 @@
 
             <article class="teacher-card">
               <div class="teacher-photo">
-                <img src="cv/55d3b703d40b1a816eb87db47faf2c064fcde7fb.png" alt="TS. Diệu Lan Hương" />
+                <img data-cms="teacher.2.photo" src="cv/55d3b703d40b1a816eb87db47faf2c064fcde7fb.png" alt="ThS. Trần Thu Hà" />
               </div>
               <div class="teacher-body">
-                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
-                <p class="teacher-role">Chủ nhiệm CLB</p>
-                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
-                <a href="index.html#dang-ky-tu-van" class="study-link-sky">
+                <h3 data-cms="teacher.2.name" class="teacher-name">ThS. Trần Thu Hà</h3>
+                <p data-cms="teacher.2.role" class="teacher-role">GV Ngữ văn &amp; Tư duy THCS</p>
+                <p data-cms="teacher.2.summary" class="teacher-bio">Hơn 10 năm giảng dạy Ngữ văn THCS, đồng hành cùng học sinh rèn lập luận và chinh phục kỳ thi vào lớp 10.</p>
+                <a href="chi-tiet-giao-vien.html?id=2" class="study-link-sky">
                   Xem chi tiết
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
                 </a>
@@ -318,13 +349,13 @@
 
             <article class="teacher-card">
               <div class="teacher-photo">
-                <img src="cv/75e2a39460101986f460e5b0f5d18eba77b5cf62.png" alt="TS. Diệu Lan Hương" />
+                <img data-cms="teacher.3.photo" src="cv/75e2a39460101986f460e5b0f5d18eba77b5cf62.png" alt="ThS. Phạm Quốc Bảo" />
               </div>
               <div class="teacher-body">
-                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
-                <p class="teacher-role">Chủ nhiệm CLB</p>
-                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
-                <a href="index.html#dang-ky-tu-van" class="study-link-sky">
+                <h3 data-cms="teacher.3.name" class="teacher-name">ThS. Phạm Quốc Bảo</h3>
+                <p data-cms="teacher.3.role" class="teacher-role">GV Thuyết trình &amp; EQ</p>
+                <p data-cms="teacher.3.summary" class="teacher-bio">Thiết kế lớp học trải nghiệm giúp học sinh làm chủ cảm xúc, tư duy mạch lạc và tự tin diễn đạt trước đám đông.</p>
+                <a href="chi-tiet-giao-vien.html?id=3" class="study-link-sky">
                   Xem chi tiết
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
                 </a>
@@ -333,13 +364,13 @@
 
             <article class="teacher-card">
               <div class="teacher-photo">
-                <img src="cv/83461e6848fa2bd6e2725bd5901506b347a2ea15.png" alt="TS. Diệu Lan Hương" />
+                <img data-cms="teacher.4.photo" src="cv/83461e6848fa2bd6e2725bd5901506b347a2ea15.png" alt="PGS.TS. Lê Hoàng Nam" />
               </div>
               <div class="teacher-body">
-                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
-                <p class="teacher-role">Chủ nhiệm CLB</p>
-                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
-                <a href="index.html#dang-ky-tu-van" class="study-link-sky">
+                <h3 data-cms="teacher.4.name" class="teacher-name">PGS.TS. Lê Hoàng Nam</h3>
+                <p data-cms="teacher.4.role" class="teacher-role">Cố vấn chuyên môn THPT</p>
+                <p data-cms="teacher.4.summary" class="teacher-bio">Hơn 22 năm nghiên cứu và giảng dạy Ngữ văn chuyên sâu, cố vấn giáo trình đọc hiểu và luyện thi THPT Quốc gia.</p>
+                <a href="chi-tiet-giao-vien.html?id=4" class="study-link-sky">
                   Xem chi tiết
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
                 </a>
@@ -348,13 +379,13 @@
 
             <article class="teacher-card">
               <div class="teacher-photo">
-                <img src="cv/f3c9011f34aa9e8de24679c69da31e53e8c7baf9.png" alt="TS. Diệu Lan Hương" />
+                <img data-cms="teacher.5.photo" src="cv/f3c9011f34aa9e8de24679c69da31e53e8c7baf9.png" alt="TS. Diệu Lan Phương" />
               </div>
               <div class="teacher-body">
-                <h3 class="teacher-name">TS. Diệu Lan Hương</h3>
-                <p class="teacher-role">Chủ nhiệm CLB</p>
-                <p class="teacher-bio">Lorem ipsum dolor sit amet, cons ectetur adi piscing elit, sed do eiusmod tempor i nc</p>
-                <a href="index.html#dang-ky-tu-van" class="study-link-sky">
+                <h3 data-cms="teacher.5.name" class="teacher-name">TS. Diệu Lan Phương</h3>
+                <p data-cms="teacher.5.role" class="teacher-role">Chủ nhiệm CLB Ngôn ngữ &amp; EQ</p>
+                <p data-cms="teacher.5.summary" class="teacher-bio">Tiến sĩ Ngữ văn với hơn 18 năm kinh nghiệm giáo dục, sáng lập phương pháp tích hợp Ngôn ngữ – Tư duy – Cảm xúc.</p>
+                <a href="chi-tiet-giao-vien.html?id=5" class="study-link-sky">
                   Xem chi tiết
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
                 </a>
@@ -379,6 +410,7 @@
   <!-- ====================================================================
        FOOTER WITH LAYERED WAVES
        ==================================================================== -->
+  <!-- @partial:footer:start -->
   <footer class="site-footer about-footer" id="footer">
     <div class="footer-wave-wrap" aria-hidden="true">
       <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
@@ -419,15 +451,15 @@
             <ul class="footer-contact-list">
               <li>
                 <svg viewBox="0 0 24 24"><path d="M21 3L3 10.5l7.5 2.5L13 20.5 21 3z"/></svg>
-                <span><strong>Địa chỉ:</strong> Lô 2, số 35 Lê Văn Thiêm, Phường Thanh Xuân, Thành phố Hà Nội.</span>
+                <span><strong>Địa chỉ:</strong> <span data-cms="global.footer_address">Lô 2, số 35 Lê Văn Thiêm, Phường Thanh Xuân, Thành phố Hà Nội.</span></span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.58 1 1 0 0 1-.25 1.01l-2.2 2.2Z"/></svg>
-                <span><strong>Hotline:</strong> 0812 034 714</span>
+                <span><strong>Hotline:</strong> <span data-cms="global.footer_phone">0812 034 714</span></span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5.1 8-5.1V7H4Zm0 2.75V17h16V9.75l-7.47 4.76a1 1 0 0 1-1.06 0L4 9.75Z"/></svg>
-                <span><strong>Email:</strong> canhcambooks.com@gmail.com</span>
+                <span><strong>Email:</strong> <span data-cms="global.footer_email">canhcambooks.com@gmail.com</span></span>
               </li>
             </ul>
           </div>
@@ -437,44 +469,57 @@
             <h4 class="footer-col-title">LINK NHANH</h4>
             <ul class="footer-links">
               <li><a href="gioi-thieu.html">Giới thiệu</a></li>
-              <li><a href="index.html#cac-hoat-dong">Cơ sở vật chất</a></li>
-              <li><a href="index.html#goc-hoc-tap">Tin tức &amp; Sự kiện</a></li>
-              <li><a href="index.html#dang-ky-tu-van">Liên hệ</a></li>
+              <li><a href="doi-ngu-giao-vien.html">Đội ngũ giáo viên</a></li>
+              <li><a href="goc-hoc-tap.html">Góc học tập</a></li>
+              <li><a href="lien-he.html">Liên hệ</a></li>
             </ul>
           </div>
 
-          <!-- Column 3: CHÍNH SÁCH -->
+          <!-- Column 3: CHÍNH SÁCH & HỖ TRỢ -->
           <div>
-            <h4 class="footer-col-title">CHÍNH SÁCH</h4>
+            <h4 class="footer-col-title">CHÍNH SÁCH &amp; HỖ TRỢ</h4>
             <ul class="footer-links">
-              <li><a href="#">Chính sách bảo mật</a></li>
-              <li><a href="index.html#dang-ky-tu-van">Hướng dẫn đăng ký khóa học</a></li>
-              <li><a href="#">Chính sách hoàn học phí</a></li>
-              <li><a href="#">Chính sách bảo mật</a></li>
+              <li><a href="chuong-trinh-hoc.html">Chương trình học</a></li>
+              <li><a href="de-thi.html">Đề thi và đáp án</a></li>
+              <li><a href="lich-khai-giang.html">Lịch khai giảng</a></li>
+              <li><a href="lien-he.html">Hướng dẫn đăng ký khóa học</a></li>
             </ul>
           </div>
 
           <!-- Column 4: FANPAGE & MẠNG XÃ HỘI -->
           <div>
             <h4 class="footer-col-title">FANPAGE</h4>
-            <div class="fanpage-box" aria-label="Khung nhúng Fanpage"></div>
+            <div class="fanpage-box" aria-label="Thông tin Fanpage Cánh Cam Books">
+              <div class="fanpage-head">
+                <span class="fanpage-avatar" aria-hidden="true">
+                  <img src="cv/b230368378b4f208b06db3b760604583f6f085f3.png" alt="" />
+                </span>
+                <div>
+                  <p class="fanpage-name">CLB Ngôn ngữ &amp; EQ — Cánh Cam</p>
+                  <p class="fanpage-sub">Cộng đồng phụ huynh &amp; học sinh yêu Văn</p>
+                </div>
+              </div>
+              <a href="https://www.facebook.com/" data-cms-href="global.link_facebook" target="_blank" rel="noopener noreferrer" class="fanpage-cta">
+                Theo dõi Fanpage &#8599;
+              </a>
+            </div>
 
             <h4 class="footer-social-title">MẠNG XÃ HỘI</h4>
             <div class="footer-socials">
-              <a href="#" class="footer-social-link" aria-label="Facebook">
+              <a href="https://www.facebook.com/" data-cms-href="global.link_facebook" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook">
                 <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg>
               </a>
-              <a href="#" class="footer-social-link" aria-label="Instagram">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none;">
                   <rect x="3" y="3" width="18" height="18" rx="5"></rect>
                   <circle cx="12" cy="12" r="4"></circle>
                   <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
                 </svg>
               </a>
-              <a href="#" class="footer-social-link" aria-label="Twitter">
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Twitter">
                 <svg viewBox="0 0 24 24"><path d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165Z"/></svg>
               </a>
-              <a href="#" class="footer-social-link" aria-label="YouTube">
+              <a href="https://www.youtube.com/" data-cms-href="global.link_youtube" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="YouTube">
                 <svg viewBox="0 0 24 24"><path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42a2.5 2.5 0 0 0-1.76 1.77C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81ZM10 15V9l5.2 3-5.2 3Z"/></svg>
               </a>
             </div>
@@ -487,11 +532,14 @@
       Copyright ©2026 Ngonngu&amp;EQ. All Rights Reserved. Designed by Vicogroup
     </div>
   </footer>
+  <!-- @partial:footer:end -->
 
   <!-- Toast Notification -->
   <div class="toast" id="toastMessage" role="status" aria-live="polite"></div>
 
-  <script src="script.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/cms-apply.js"></script>
+  <script src="assets/js/site-enhancements.js"></script>
 </body>
 </html>
 

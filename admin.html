@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Quản trị nội dung — Ngôn ngữ và EQ</title>
+  <link rel="icon" type="image/png" href="cv/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/admin/admin.css" />
+</head>
+<body>
+  <!-- ==================================================================
+       1. CỔNG ĐĂNG NHẬP QUẢN TRỊ (HIỂN THỊ MẶC ĐỊNH KHI CHƯA XÁC THỰC)
+       ================================================================== -->
+  <main id="adminLoginView" class="adm-login-screen">
+    <section class="adm-login-card" aria-labelledby="adminLoginHeading">
+      <div class="adm-login-badge">
+        <span aria-hidden="true">&#128274;</span>
+        <span>Khu vực quản trị ẩn</span>
+      </div>
+
+      <h1 id="adminLoginHeading" class="adm-login-title">Đăng nhập Quản trị viên</h1>
+      <p class="adm-login-desc">
+        Chỉ tài khoản quản trị được cấp quyền mới có thể cập nhật văn bản và hình ảnh trên các trang cố định.
+      </p>
+
+      <div id="adminLoginError" class="adm-alert adm-alert-error" role="alert" hidden></div>
+
+      <form id="adminLoginForm" novalidate>
+        <div class="adm-field">
+          <label for="adminUsername" class="adm-label">Tên đăng nhập</label>
+          <input
+            id="adminUsername"
+            name="username"
+            type="text"
+            class="adm-input"
+            autocomplete="username"
+            placeholder="Nhập tên tài khoản quản trị"
+            required
+          />
+        </div>
+
+        <div class="adm-field">
+          <label for="adminPassword" class="adm-label">Mật khẩu</label>
+          <div class="adm-password-wrap">
+            <input
+              id="adminPassword"
+              name="password"
+              type="password"
+              class="adm-input"
+              autocomplete="current-password"
+              placeholder="Nhập mật khẩu quản trị"
+              required
+            />
+            <button
+              type="button"
+              id="toggleLoginPassBtn"
+              class="adm-toggle-pass"
+              aria-pressed="false"
+            >
+              Hiện
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="adm-btn adm-btn-navy adm-btn-block">
+          Đăng nhập vào trang quản trị
+        </button>
+      </form>
+
+      <div class="adm-login-footer">
+        <span>Chế độ khóa bố cục &amp; giao diện</span>
+        <a href="index.html">&larr; Về trang chủ</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================================
+       2. BẢNG QUẢN TRỊ NỘI DUNG KHÓA BỐ CỤC (CHỈ MỞ SAU KHI ĐĂNG NHẬP)
+       ================================================================== -->
+  <div id="adminDashboardView" class="adm-shell" hidden>
+    <header class="adm-topbar">
+      <div class="adm-topbar-inner">
+        <div class="adm-brand">
+          <span class="adm-brand-mark" aria-hidden="true">EQ</span>
+          <div>
+            <p class="adm-brand-title">Quản trị nội dung — Ngôn ngữ &amp; EQ</p>
+            <p class="adm-brand-sub">Cổng biên tập ẩn dành cho quản trị viên</p>
+          </div>
+        </div>
+
+        <div class="adm-lock-pill" title="Không cho phép thay đổi bố cục, màu sắc hay CSS của website">
+          <span aria-hidden="true">&#128274;</span>
+          <span>Khóa bố cục: Chỉ sửa chữ &amp; đổi ảnh</span>
+        </div>
+
+        <div class="adm-topbar-actions">
+          <button type="button" id="adminOpenBackupBtn" class="adm-btn adm-btn-secondary adm-btn-sm">
+            Sao lưu JSON
+          </button>
+          <button type="button" id="adminOpenPassBtn" class="adm-btn adm-btn-secondary adm-btn-sm">
+            Đổi mật khẩu
+          </button>
+          <button type="button" id="adminLogoutBtn" class="adm-btn adm-btn-primary adm-btn-sm">
+            Đăng xuất
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="adm-body">
+      <!-- Sidebar: Danh sách các trang cố định -->
+      <aside class="adm-sidebar" aria-label="Danh sách trang cố định">
+        <div class="adm-sidebar-head">
+          <h2 class="adm-sidebar-title">Hộp thư khách hàng</h2>
+        </div>
+        <div style="padding:8px;border-bottom:1px solid var(--adm-border);display:flex;flex-direction:column;gap:4px;">
+          <button type="button" id="adminLeadsNavBtn" class="adm-page-btn">
+            <span>Đăng ký tư vấn</span>
+            <span id="adminLeadsBadge" class="adm-page-count">0</span>
+          </button>
+          <button type="button" id="adminExamsNavBtn" class="adm-page-btn">
+            <span>Kho Đề thi &amp; Đáp án</span>
+            <span id="adminExamsBadge" class="adm-page-count">18</span>
+          </button>
+        </div>
+        <div class="adm-sidebar-head">
+          <h2 class="adm-sidebar-title">Các form &amp; trang cố định</h2>
+        </div>
+        <ul id="adminPageList" class="adm-page-list"></ul>
+        <div class="adm-sidebar-foot">
+          <div class="adm-stat-line">
+            <span>Mục đã chỉnh sửa:</span>
+            <strong><span id="adminTotalEditedCount">0</span> / <span id="adminTotalSlotsCount">0</span></strong>
+          </div>
+          <button type="button" id="adminResetAllBtn" class="adm-btn adm-btn-danger-ghost adm-btn-sm">
+            Khôi phục toàn bộ về mặc định
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Editor -->
+      <main class="adm-main">
+        <!-- Mobile Page Selector -->
+        <div class="adm-mobile-page-select">
+          <label for="adminMobilePageSelect" class="adm-label">Chọn trang cần chỉnh sửa</label>
+          <select id="adminMobilePageSelect" class="adm-select"></select>
+        </div>
+
+        <section class="adm-page-header" aria-labelledby="adminPageTitle">
+          <div class="adm-page-header-top">
+            <div>
+              <h1 id="adminPageTitle" class="adm-page-heading">Thông tin chung</h1>
+              <p id="adminPageDesc" class="adm-page-desc"></p>
+            </div>
+            <div class="adm-page-actions">
+              <a
+                id="adminPreviewPageLink"
+                href="index.html"
+                target="_blank"
+                rel="noopener"
+                class="adm-btn adm-btn-secondary adm-btn-sm"
+              >
+                Mở trang xem trực tiếp &#8599;
+              </a>
+              <button type="button" id="adminResetPageBtn" class="adm-btn adm-btn-danger-ghost adm-btn-sm">
+                Khôi phục trang này
+              </button>
+            </div>
+          </div>
+
+          <div id="adminTeacherPicker" class="adm-teacher-picker" hidden></div>
+
+          <div class="adm-toolbar">
+            <div class="adm-search-box">
+              <input
+                id="adminSlotSearch"
+                type="search"
+                class="adm-input"
+                placeholder="Tìm mục cần sửa..."
+                aria-label="Tìm mục nội dung"
+              />
+            </div>
+
+            <div class="adm-toolbar-right">
+              <div class="adm-filter-pills" role="group" aria-label="Lọc loại nội dung">
+                <button type="button" class="adm-pill is-active" data-filter-type="all" aria-pressed="true">
+                  Tất cả
+                </button>
+                <button type="button" class="adm-pill" data-filter-type="text" aria-pressed="false">
+                  Văn bản
+                </button>
+                <button type="button" class="adm-pill" data-filter-type="image" aria-pressed="false">
+                  Hình ảnh
+                </button>
+                <button type="button" class="adm-pill" data-filter-type="modified" aria-pressed="false">
+                  Đã sửa
+                </button>
+              </div>
+
+              <button type="button" id="adminToggleAllSectionsBtn" class="adm-btn-link" title="Mở rộng hoặc thu gọn tất cả nhóm mục">
+                Mở tất cả
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <div class="adm-policy-banner" role="note" hidden>
+          <span>Khóa bố cục: chỉ cập nhật văn bản và hình ảnh vào khung có sẵn.</span>
+        </div>
+
+        <div id="adminEditorContainer"></div>
+
+        <!-- Consultation Leads Management View -->
+        <section id="adminLeadsView" hidden aria-label="Danh sách đăng ký tư vấn"></section>
+
+        <!-- Exam Bank Management View -->
+        <section id="adminExamsView" hidden aria-label="Quản lý Kho Đề thi và Đáp án"></section>
+
+        <!-- Sticky Save Bar -->
+        <div id="adminSaveBar" class="adm-save-bar" hidden>
+          <span id="adminSaveStatus" class="adm-save-status"></span>
+          <div class="adm-save-bar-btns">
+            <button type="button" id="adminDiscardBtn" class="adm-btn adm-btn-secondary adm-btn-sm">
+              Hủy nháp
+            </button>
+            <button type="button" id="adminSaveBtn" class="adm-btn adm-btn-primary adm-btn-sm">
+              Lưu thay đổi
+            </button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL: CHỌN ẢNH TỪ KHO CV/
+       ================================================================== -->
+  <div id="adminGalleryModal" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle" hidden>
+    <div class="adm-modal">
+      <div class="adm-modal-head">
+        <h2 id="galleryModalTitle" class="adm-modal-title">Chọn ảnh có sẵn trong thư mục cv/</h2>
+        <button type="button" class="adm-modal-close" data-close-modal aria-label="Đóng">&times;</button>
+      </div>
+      <div class="adm-modal-body">
+        <div id="adminGalleryGrid" class="adm-gallery-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL: SAO LƯU & KHÔI PHỤC JSON
+       ================================================================== -->
+  <div id="adminBackupModal" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle" hidden>
+    <div class="adm-modal adm-modal-sm">
+      <div class="adm-modal-head">
+        <h2 id="backupModalTitle" class="adm-modal-title">Sao lưu &amp; Khôi phục nội dung</h2>
+        <button type="button" class="adm-modal-close" data-close-modal aria-label="Đóng">&times;</button>
+      </div>
+      <div class="adm-modal-body">
+        <p style="margin-top:0;font-size:0.88rem;color:#475569;">
+          Xuất toàn bộ chữ và ảnh đã chỉnh sửa ra tệp JSON để sao lưu hoặc chuyển sang máy tính khác.
+        </p>
+        <div id="adminBackupAlert" class="adm-alert" hidden></div>
+
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <button type="button" id="adminExportJsonBtn" class="adm-btn adm-btn-navy">
+            Tải xuống tệp sao lưu (.json)
+          </button>
+
+          <label class="adm-btn adm-btn-secondary adm-file-label">
+            Nhập tệp sao lưu (.json)
+            <input id="adminImportJsonInput" type="file" accept="application/json,.json" />
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL: ĐỔI MẬT KHẨU QUẢN TRỊ
+       ================================================================== -->
+  <div id="adminPassModal" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="passModalTitle" hidden>
+    <div class="adm-modal adm-modal-sm">
+      <div class="adm-modal-head">
+        <h2 id="passModalTitle" class="adm-modal-title">Đổi mật khẩu quản trị</h2>
+        <button type="button" class="adm-modal-close" data-close-modal aria-label="Đóng">&times;</button>
+      </div>
+      <div class="adm-modal-body">
+        <div id="adminPassAlert" class="adm-alert" hidden></div>
+        <form id="adminPassForm" novalidate>
+          <div class="adm-field">
+            <label for="admCurrentPass" class="adm-label">Mật khẩu hiện tại</label>
+            <input id="admCurrentPass" type="password" class="adm-input" autocomplete="current-password" required />
+          </div>
+          <div class="adm-field">
+            <label for="admNewPass" class="adm-label">Mật khẩu mới (tối thiểu 8 ký tự, gồm chữ và số)</label>
+            <input id="admNewPass" type="password" class="adm-input" autocomplete="new-password" required />
+          </div>
+          <div class="adm-field">
+            <label for="admConfirmPass" class="adm-label">Nhập lại mật khẩu mới</label>
+            <input id="admConfirmPass" type="password" class="adm-input" autocomplete="new-password" required />
+          </div>
+          <button type="submit" class="adm-btn adm-btn-primary adm-btn-block">
+            Cập nhật mật khẩu
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL: THÊM / CHỈNH SỬA ĐỀ THI & ĐÁP ÁN
+       ================================================================== -->
+  <div id="adminExamModal" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="examModalTitle" hidden>
+    <div class="adm-modal">
+      <div class="adm-modal-head">
+        <h2 id="examModalTitle" class="adm-modal-title">Chỉnh sửa Đề thi &amp; Đáp án</h2>
+        <button type="button" class="adm-modal-close" data-close-modal aria-label="Đóng">&times;</button>
+      </div>
+      <div class="adm-modal-body">
+        <div id="adminExamAlert" class="adm-alert adm-alert-error" hidden></div>
+        <form id="adminExamForm" novalidate>
+          <input type="hidden" id="admExamId" />
+          <input type="hidden" id="admExamIsNew" value="0" />
+
+          <div class="adm-form-group-title">1. Thông tin chung của đề thi</div>
+
+          <div class="adm-field">
+            <label for="admExamTitle" class="adm-label">Tiêu đề đề thi *</label>
+            <input id="admExamTitle" type="text" class="adm-input" maxlength="180" required />
+          </div>
+
+          <div class="adm-form-grid-3">
+            <div class="adm-field">
+              <label for="admExamLevel" class="adm-label">Cấp học *</label>
+              <select id="admExamLevel" class="adm-select">
+                <option value="tieu-hoc">Tiểu học</option>
+                <option value="thcs">Cấp 2 (THCS)</option>
+                <option value="thpt">Cấp 3 (THPT)</option>
+              </select>
+            </div>
+            <div class="adm-field">
+              <label for="admExamCategory" class="adm-label">Phân loại đề *</label>
+              <select id="admExamCategory" class="adm-select">
+                <option value="chuyen-cap">Thi chuyển cấp</option>
+                <option value="hoc-ky">Đề học kỳ</option>
+                <option value="luyen-tap">Đề luyện tập</option>
+              </select>
+            </div>
+            <div class="adm-field">
+              <label for="admExamGrade" class="adm-label">Lớp áp dụng *</label>
+              <input id="admExamGrade" type="text" class="adm-input" placeholder="VD: Lớp 5 lên 6, Lớp 9" required />
+            </div>
+          </div>
+
+          <div class="adm-form-grid-3">
+            <div class="adm-field">
+              <label for="admExamDuration" class="adm-label">Thời gian *</label>
+              <input id="admExamDuration" type="text" class="adm-input" placeholder="VD: 60 phút" required />
+            </div>
+            <div class="adm-field">
+              <label for="admExamYear" class="adm-label">Năm học</label>
+              <input id="admExamYear" type="text" class="adm-input" placeholder="2025 – 2026" />
+            </div>
+            <div class="adm-field">
+              <label for="admExamStructure" class="adm-label">Cấu trúc đề</label>
+              <input id="admExamStructure" type="text" class="adm-input" placeholder="2 phần (Đọc hiểu + Viết)" />
+            </div>
+          </div>
+
+          <div class="adm-form-group-title">2. Mô tả, Câu hỏi &amp; Hướng dẫn chấm</div>
+
+          <div class="adm-field">
+            <label for="admExamSummary" class="adm-label">Mô tả ngắn *</label>
+            <textarea id="admExamSummary" class="adm-textarea" rows="2" maxlength="360" required></textarea>
+          </div>
+
+          <div class="adm-field">
+            <label for="admExamQuestions" class="adm-label">Nội dung đề thi tham khảo (mỗi phần 1 dòng) *</label>
+            <textarea id="admExamQuestions" class="adm-textarea" rows="4" required></textarea>
+          </div>
+
+          <div class="adm-field">
+            <label for="admExamAnswers" class="adm-label">Đáp án &amp; Hướng dẫn chấm (mỗi mục 1 dòng) *</label>
+            <textarea id="admExamAnswers" class="adm-textarea" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="adm-btn adm-btn-primary adm-btn-block">
+            Lưu đề thi &amp; Áp dụng ngay
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="adminToast" class="adm-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="src/teacher-detail/teachers-api.js"></script>
+  <script src="src/exam-bank/exams-api.js"></script>
+  <script src="src/admin/exams-cms-store.js"></script>
+  <script src="src/admin/leads-store.js"></script>
+  <script src="src/admin/cms-schema.js"></script>
+  <script src="src/admin/cms-store.js"></script>
+  <script src="src/admin/admin-auth.js"></script>
+  <script src="src/admin/admin-leads-panel.js"></script>
+  <script src="src/admin/admin-exams-panel.js"></script>
+  <script src="src/admin/admin-modals.js"></script>
+  <script src="src/admin/admin.page.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,1688 @@
+/* ==========================================================================
+   ABOUT PAGE (GIỚI THIỆU — VỀ CHÚNG TÔI)
+   ========================================================================== */
+.nav-link.active {
+  color: var(--sky);
+}
+
+.about-center-head {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.about-center-subtitle {
+  margin-top: 12px;
+  font-size: clamp(14px, 1.15vw, 16.5px);
+  font-weight: 500;
+  color: #1F354D;
+  line-height: 1.55;
+}
+
+/* 1. BẢN SẮC CỦA NGÔN NGỮ VÀ EQ */
+.identity-section {
+  background: var(--white);
+  padding: clamp(44px, 4.5vw, 66px) 0 clamp(50px, 5vw, 74px);
+}
+
+.identity-grid {
+  margin-top: 66px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.2vw, 30px);
+}
+
+.identity-card {
+  position: relative;
+  border-radius: 12px;
+  padding: 58px clamp(20px, 2.4vw, 32px) 34px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.identity-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.identity-card.theme-yellow {
+  background: #FFFDFA;
+  border: 1px solid #FBE39E;
+}
+
+.identity-card.theme-green {
+  background: #FAFDF6;
+  border: 1px solid #D9ECB8;
+}
+
+.identity-card.theme-blue {
+  background: #F4FBFF;
+  border: 1px solid #B5E4FA;
+}
+
+.identity-icon-circle {
+  position: absolute;
+  top: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(11, 60, 116, 0.12);
+}
+
+.identity-card.theme-yellow .identity-icon-circle {
+  background: #FFC60B;
+}
+
+.identity-card.theme-green .identity-icon-circle {
+  background: #97CA3D;
+}
+
+.identity-card.theme-blue .identity-icon-circle {
+  background: #00A4EB;
+}
+
+.identity-card-title {
+  text-align: center;
+  font-size: clamp(18px, 1.5vw, 21px);
+  font-weight: 800;
+  color: var(--navy);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  letter-spacing: 0.2px;
+}
+
+.identity-card-desc {
+  font-size: clamp(13.5px, 1.05vw, 15px);
+  color: #354C66;
+  line-height: 1.62;
+  text-align: left;
+}
+
+/* 2. PHƯƠNG PHÁP GIÁO DỤC */
+.method-section {
+  background: #EEF7FE;
+  padding: clamp(46px, 4.8vw, 72px) 0;
+}
+
+.method-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.15fr);
+  gap: clamp(26px, 3.8vw, 60px);
+  align-items: center;
+}
+
+.about-script-eyebrow {
+  font-family: var(--font-main);
+  font-size: clamp(14px, 1.25vw, 17px);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--sky);
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+.about-block-heading {
+  font-size: clamp(20px, 1.85vw, 27px);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.about-block-text {
+  font-size: clamp(14px, 1.05vw, 15px);
+  color: #364F6B;
+  line-height: 1.65;
+  margin-bottom: 22px;
+}
+
+.method-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.method-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: clamp(14px, 1.05vw, 15px);
+  color: #2A435D;
+  font-weight: 500;
+}
+
+.method-check-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: #97CA3D;
+}
+
+.btn-method-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--sky);
+  color: var(--white);
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 13px 28px;
+  border-radius: 999px;
+  box-shadow: 0 5px 16px rgba(0, 164, 235, 0.28);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-method-cta:hover {
+  background: var(--sky-dark);
+  transform: translateY(-1px);
+}
+
+.btn-method-cta svg {
+  transition: transform 0.2s ease;
+}
+
+.btn-method-cta:hover svg {
+  transform: translateX(3px);
+}
+
+.method-visual img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+/* 3. CHÚNG TÔI TIN RẰNG... */
+.belief-section {
+  background: var(--white);
+  padding: clamp(48px, 5vw, 76px) 0;
+}
+
+.belief-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.12fr);
+  gap: clamp(24px, 3vw, 48px);
+  align-items: center;
+}
+
+.belief-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.belief-stat-card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 16px 12px;
+  border: 1px solid #EEF4FA;
+  box-shadow: 0 4px 16px rgba(11, 60, 116, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.belief-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.belief-stat-num {
+  display: block;
+  font-size: clamp(20px, 1.8vw, 25px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.belief-stat-num.pink {
+  color: #E91E63;
+}
+
+.belief-stat-num.green {
+  color: #97CA3D;
+}
+
+.belief-stat-num.navy {
+  color: var(--navy);
+}
+
+.belief-stat-num.yellow {
+  color: #FFC107;
+}
+
+.belief-stat-label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #243C56;
+  line-height: 1.38;
+}
+
+.founder-quote-card {
+  background: #FFF4F6;
+  border-radius: 20px;
+  padding: clamp(16px, 1.8vw, 22px) clamp(20px, 2.4vw, 30px) clamp(16px, 1.8vw, 22px) clamp(16px, 1.8vw, 22px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.95fr);
+  gap: clamp(18px, 2vw, 28px);
+  align-items: center;
+}
+
+.founder-photo-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 1 / 0.95;
+}
+
+.founder-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.founder-quote-text {
+  font-size: clamp(14.5px, 1.18vw, 17px);
+  font-weight: 600;
+  color: #C82356;
+  line-height: 1.62;
+  margin-bottom: 24px;
+}
+
+.founder-name {
+  font-size: clamp(15px, 1.25vw, 17px);
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.founder-role {
+  font-size: 13.5px;
+  color: #364F6B;
+  line-height: 1.48;
+}
+
+/* 4. ĐỘI NGŨ GIÁO VIÊN (ABOUT PAGE VARIANT) */
+.about-teachers-section {
+  padding: clamp(46px, 4.8vw, 64px) 0 clamp(46px, 4.8vw, 60px);
+}
+
+.teachers-center-head {
+  margin-bottom: 30px;
+}
+
+.teachers-center-cta {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-footer {
+  margin-top: 0;
+}
+
+.about-footer .footer-wave-wrap {
+  background: var(--sky-bg);
+}
+
+/* ABOUT PAGE RESPONSIVE */
+@media (max-width: 1080px) {
+  .method-grid,
+  .belief-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .belief-stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .identity-grid {
+    grid-template-columns: 1fr;
+    gap: 54px;
+    margin-top: 56px;
+  }
+}
+
+@media (max-width: 680px) {
+  .identity-section {
+    padding: 34px 0 42px;
+  }
+  .identity-grid {
+    margin-top: 48px;
+    gap: 46px;
+  }
+  .identity-card {
+    padding: 50px 20px 26px;
+  }
+  .identity-icon-circle {
+    width: 64px;
+    height: 64px;
+    top: -32px;
+  }
+  .method-section,
+  .belief-section {
+    padding: 36px 0;
+  }
+  .method-grid,
+  .belief-grid {
+    gap: 24px;
+  }
+  .belief-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+  }
+  .belief-stat-card {
+    padding: 14px 12px;
+  }
+  .founder-quote-card {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 16px;
+    border-radius: 16px;
+  }
+  .founder-photo-wrap {
+    aspect-ratio: 4 / 3;
+  }
+  .founder-quote-text {
+    margin-bottom: 16px;
+  }
+  .about-teachers-section {
+    padding: 36px 0 40px;
+  }
+  .teachers-center-head {
+    margin-bottom: 20px;
+  }
+  .teachers-center-cta {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-method-cta {
+    width: 100%;
+    justify-content: center;
+    padding: 13px 20px;
+  }
+}
+
+/* ==========================================================================
+   TEACHERS DIRECTORY PAGE (ĐỘI NGŨ GIÁO VIÊN)
+   ========================================================================== */
+.breadcrumb-bar {
+  background: #F4F6F8;
+  border-bottom: 1px solid #EAECEF;
+  padding: 12px 0;
+}
+
+.breadcrumb-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.breadcrumb-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #333F4D;
+}
+
+.breadcrumb-home:hover,
+.breadcrumb-link:hover {
+  color: var(--sky);
+}
+
+.breadcrumb-sep {
+  color: #9AA7B5;
+  font-weight: 500;
+}
+
+.breadcrumb-link {
+  color: #3C4D61;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
+.breadcrumb-current {
+  color: var(--sky);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
+.teachers-page-canvas {
+  position: relative;
+  background-color: #F4FAFF;
+  background-image: url('../../cv/e9e62010f062e269b039c4817087a4677e0b772f.png');
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 100% auto;
+  overflow: hidden;
+}
+
+.teachers-directory-section {
+  position: relative;
+  z-index: 2;
+  padding-bottom: clamp(24px, 3vw, 44px);
+}
+
+.teachers-hero-head {
+  position: relative;
+  padding: clamp(32px, 5vw, 82px) clamp(16px, 6.5vw, 130px) clamp(34px, 5.2vw, 82px);
+  text-align: center;
+}
+
+.teachers-slogan-script {
+  position: absolute;
+  left: clamp(18px, 4vw, 72px);
+  top: clamp(20px, 3.8vw, 62px);
+  font-family: var(--font-main);
+  font-style: italic;
+  font-size: clamp(13px, 1.25vw, 19px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--navy);
+  line-height: 1.32;
+  text-align: center;
+  transform: rotate(-7deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+.teachers-hero-center {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.teachers-hero-title {
+  font-size: clamp(20px, 2.05vw, 31px);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.teachers-hero-title .hl-sky {
+  color: var(--sky);
+}
+
+.teachers-hero-title .hl-pink {
+  color: var(--pink);
+}
+
+.teachers-hero-subtitle {
+  margin-top: 8px;
+  font-size: clamp(14px, 1.3vw, 19px);
+  font-style: italic;
+  font-weight: 500;
+  color: #1B3E69;
+}
+
+/* 3x3 Horizontal Teacher Cards */
+.teachers-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 1.8vw, 26px);
+}
+
+.teacher-dir-card {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid rgba(203, 231, 248, 0.45);
+  box-shadow: 0 6px 22px rgba(11, 60, 116, 0.08);
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: 16px;
+  align-items: stretch;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.teacher-dir-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.teacher-dir-photo {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  min-height: 205px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.teacher-dir-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.teacher-dir-info {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 2px 4px 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.teacher-dir-name {
+  font-size: clamp(14.5px, 1.05vw, 16px);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.teacher-dir-role {
+  margin-top: 3px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #36506B;
+  line-height: 1.35;
+}
+
+.teacher-dir-divider {
+  display: block;
+  width: 66px;
+  height: 2px;
+  background: var(--navy);
+  border-radius: 2px;
+  margin: 10px 0 12px;
+}
+
+.teacher-dir-bio {
+  font-size: 12.8px;
+  font-style: italic;
+  color: #425D78;
+  line-height: 1.52;
+  margin-bottom: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.teacher-dir-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sky);
+  align-self: flex-start;
+}
+
+.teacher-dir-link svg {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.2s ease;
+}
+
+.teacher-dir-link:hover svg {
+  transform: translateX(3px);
+}
+
+.teachers-bottom-hills {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: clamp(8px, 1.8vw, 24px);
+  line-height: 0;
+}
+
+.teachers-bottom-hills img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.teachers-footer {
+  margin-top: clamp(-84px, -5.6vw, -28px);
+  position: relative;
+  z-index: 3;
+}
+
+.teachers-footer .footer-wave-wrap {
+  background: transparent;
+}
+
+/* TEACHERS DIRECTORY PAGE RESPONSIVE */
+@media (max-width: 1120px) {
+  .teachers-directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .teachers-slogan-script {
+    display: none;
+  }
+  .teachers-hero-head {
+    padding: 28px 20px 26px;
+  }
+}
+
+@media (max-width: 680px) {
+  .breadcrumb-bar {
+    padding: 10px 0;
+  }
+  .breadcrumb-list {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .teachers-page-canvas {
+    background-size: 165% auto;
+  }
+  .teachers-hero-head {
+    padding: 24px 16px 22px;
+  }
+  .teachers-directory-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .teacher-dir-card {
+    padding: 12px;
+    gap: 14px;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  }
+  .teacher-dir-divider {
+    width: 52px;
+    margin: 8px 0 10px;
+  }
+  .teacher-dir-bio {
+    font-size: 12.5px;
+    margin-bottom: 10px;
+  }
+  .teachers-footer {
+    margin-top: clamp(-36px, -6vw, -16px);
+  }
+}
+
+@media (max-width: 380px) {
+  .teacher-dir-card {
+    grid-template-columns: 1fr;
+  }
+  .teacher-dir-photo {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (hover: none) {
+  .teacher-dir-card:hover {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   PROGRAMS PAGE (CHƯƠNG TRÌNH HỌC)
+   ========================================================================== */
+.pillars-section {
+  background: var(--white);
+  padding: clamp(24px, 2.8vw, 38px) 0 10px;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 1.8vw, 24px);
+}
+
+.pillar-card {
+  border-radius: 12px;
+  padding: clamp(14px, 1.5vw, 20px) clamp(16px, 1.8vw, 24px);
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.5vw, 20px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pillar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+.pillar-card.theme-yellow {
+  background: #FFFDF4;
+}
+
+.pillar-card.theme-green {
+  background: #F9FDF4;
+}
+
+.pillar-card.theme-blue {
+  background: #F2FAFF;
+}
+
+.pillar-card.theme-pink {
+  background: #FFF4F7;
+}
+
+.pillar-icon-circle {
+  width: clamp(54px, 4.8vw, 68px);
+  height: clamp(54px, 4.8vw, 68px);
+  border-radius: 50%;
+  flex-shrink: 0;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pillar-card.theme-yellow .pillar-icon-circle {
+  background: #FFC60B;
+}
+
+.pillar-card.theme-green .pillar-icon-circle {
+  background: #97CA3D;
+}
+
+.pillar-card.theme-blue .pillar-icon-circle {
+  background: #00A4EB;
+}
+
+.pillar-card.theme-pink .pillar-icon-circle {
+  background: #E0185B;
+}
+
+.pillar-label {
+  font-size: clamp(14.5px, 1.2vw, 18px);
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.32;
+}
+
+.program-level-section {
+  padding: clamp(24px, 2.8vw, 36px) 0 clamp(22px, 2.6vw, 32px);
+}
+
+.program-level-section:last-of-type {
+  padding-bottom: clamp(40px, 4.5vw, 58px);
+}
+
+.program-subtitle {
+  max-width: 720px;
+}
+
+.program-card {
+  border-radius: 14px;
+  border: 1px solid #E6F0F8;
+  box-shadow: 0 6px 20px rgba(11, 60, 116, 0.065);
+}
+
+.program-card .course-card-body {
+  padding: 18px 20px 20px;
+}
+
+.program-card .course-title {
+  font-size: 16px;
+  line-height: 1.4;
+  min-height: 45px;
+  margin-bottom: 12px;
+}
+
+.program-card .course-features {
+  gap: 9px;
+  margin-bottom: 18px;
+}
+
+.program-card .card-detail-link {
+  font-size: 13.5px;
+  font-weight: 700;
+  padding-top: 4px;
+}
+
+@media (max-width: 1024px) {
+  .pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .pillars-section {
+    padding: 18px 0 6px;
+  }
+  .pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .pillar-card {
+    padding: 12px 12px;
+    gap: 10px;
+  }
+  .pillar-icon-circle {
+    width: 44px;
+    height: 44px;
+  }
+  .pillar-icon-circle svg {
+    width: 22px;
+    height: 22px;
+  }
+  .pillar-label {
+    font-size: 13.5px;
+  }
+  .program-card .course-card-body {
+    padding: 16px 16px 18px;
+  }
+  .program-card .course-title {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 360px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (hover: none) {
+  .pillar-card:hover {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   EXAM PREP PAGE (LUYỆN THI)
+   ========================================================================== */
+.exam-hero-section {
+  padding: clamp(26px, 3vw, 38px) 0 clamp(38px, 4.2vw, 56px);
+}
+
+.exam-why-section {
+  background: #F2F8FA;
+  padding: clamp(40px, 4.5vw, 64px) 0 clamp(36px, 4vw, 54px);
+}
+
+.exam-why-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
+  gap: clamp(24px, 3.6vw, 56px);
+  align-items: center;
+}
+
+.exam-why-visual {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 22px rgba(11, 60, 116, 0.08);
+}
+
+.exam-why-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.exam-why-title {
+  font-size: clamp(20px, 1.85vw, 27px);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.35;
+  margin-bottom: 18px;
+}
+
+.exam-why-title .hl-pink {
+  color: #D81B60;
+}
+
+.exam-why-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: clamp(13.5px, 1.05vw, 15px);
+  color: #2A435D;
+  line-height: 1.64;
+}
+
+.btn-exam-more {
+  margin-top: 24px;
+}
+
+.exam-footer {
+  margin-top: 0;
+}
+
+.exam-footer .footer-wave-wrap {
+  background: #F2F8FA;
+}
+
+@media (max-width: 960px) {
+  .exam-why-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+}
+
+@media (max-width: 600px) {
+  .exam-why-section {
+    padding: 32px 0 30px;
+  }
+  .btn-exam-more {
+    margin-top: 20px;
+  }
+}
+
+/* ==========================================================================
+   SCHEDULE PAGE (LỊCH KHAI GIẢNG)
+   ========================================================================== */
+.schedule-pillars-wrap {
+  position: relative;
+  z-index: 2;
+  padding-top: clamp(20px, 3vw, 44px);
+}
+
+.schedule-pillars-grid .pillar-card.theme-yellow {
+  background: rgba(255, 253, 244, 0.72);
+}
+
+.schedule-pillars-grid .pillar-card.theme-green {
+  background: rgba(249, 253, 244, 0.72);
+}
+
+.schedule-pillars-grid .pillar-card.theme-blue {
+  background: rgba(242, 250, 255, 0.72);
+}
+
+.schedule-pillars-grid .pillar-card.theme-pink {
+  background: rgba(255, 244, 247, 0.72);
+}
+
+.schedule-list-section {
+  position: relative;
+  z-index: 2;
+  padding: clamp(36px, 5vw, 76px) 0 clamp(22px, 3vw, 40px);
+}
+
+.schedule-page-title {
+  text-align: center;
+  font-size: clamp(22px, 2.3vw, 32px);
+  font-weight: 800;
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: clamp(22px, 2.6vw, 36px);
+}
+
+.schedule-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 26px);
+}
+
+.schedule-card {
+  background: var(--white);
+  border-radius: 14px;
+  border: 1px solid #BFE3F9;
+  box-shadow: 0 5px 18px rgba(11, 60, 116, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.schedule-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.schedule-card-thumb {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.schedule-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.schedule-card:hover .schedule-card-thumb img {
+  transform: scale(1.04);
+}
+
+.schedule-card-body {
+  position: relative;
+  padding: 0 20px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.schedule-card.theme-yellow .course-badge {
+  background: var(--yellow-badge);
+}
+
+.schedule-card.theme-green .course-badge {
+  background: var(--green-badge);
+}
+
+.schedule-card.theme-blue .course-badge {
+  background: var(--sky);
+}
+
+.schedule-card-title {
+  font-size: clamp(14.5px, 1.15vw, 16.5px);
+  font-weight: 800;
+  color: var(--navy);
+  text-transform: uppercase;
+  line-height: 1.38;
+  margin-bottom: 10px;
+}
+
+.schedule-card-desc {
+  font-size: 13.5px;
+  color: #4A627A;
+  line-height: 1.58;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 960px) {
+  .schedule-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .schedule-list-section {
+    padding: 26px 0 20px;
+  }
+  .schedule-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .schedule-card-body {
+    padding: 0 16px 18px;
+  }
+}
+
+@media (hover: none) {
+  .schedule-card:hover {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   STUDY CORNER PAGE (GÓC HỌC TẬP)
+   ========================================================================== */
+.study-page-section {
+  padding: clamp(26px, 3vw, 40px) 0 clamp(22px, 2.8vw, 34px);
+}
+
+.video-cards-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 2.2vw, 28px);
+}
+
+.lecture-video-card {
+  background: #EDF6FE;
+  border-radius: 16px;
+  padding: clamp(18px, 2vw, 26px) clamp(16px, 1.8vw, 24px) clamp(16px, 1.8vw, 24px);
+}
+
+.lecture-video-title {
+  font-size: clamp(18px, 1.6vw, 23px);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.28;
+}
+
+.lecture-video-sub {
+  margin-top: 4px;
+  margin-bottom: 16px;
+  font-size: 13.5px;
+  color: #365C82;
+}
+
+.lecture-video-thumb {
+  aspect-ratio: 16 / 9.5;
+  border-radius: 12px;
+}
+
+/* Tài liệu học tập & Đề thi và đáp án */
+.resource-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 26px);
+}
+
+.resource-card {
+  border-radius: 16px;
+  padding: clamp(24px, 2.8vw, 38px) clamp(20px, 2.4vw, 34px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.resource-card.theme-yellow {
+  background: #FFFDF3;
+}
+
+.resource-card.theme-green {
+  background: #F8FCF4;
+}
+
+.resource-card.theme-blue {
+  background: #F2FAFF;
+}
+
+.resource-icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.resource-card.theme-yellow .resource-icon-circle {
+  background: #FFF5CC;
+  color: #F2B705;
+}
+
+.resource-card.theme-green .resource-icon-circle {
+  background: #EAF6DA;
+  color: #8BC34A;
+}
+
+.resource-card.theme-blue .resource-icon-circle {
+  background: #DCF2FE;
+  color: #00A4EB;
+}
+
+.resource-card-title {
+  font-size: clamp(18px, 1.5vw, 21px);
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.resource-card-desc {
+  width: 100%;
+  max-width: 280px;
+  font-size: 13.5px;
+  color: #4D6680;
+  line-height: 1.56;
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.resource-card-btn {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: var(--white);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 9px 28px;
+  border-radius: 999px;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.resource-card-btn:hover {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+
+.resource-card.theme-yellow .resource-card-btn {
+  background: #FFC60B;
+}
+
+.resource-card.theme-green .resource-card-btn {
+  background: #97CA3D;
+}
+
+.resource-card.theme-blue .resource-card-btn {
+  background: #00A4EB;
+}
+
+/* Góc cha mẹ Banner */
+.parents-banner-section {
+  padding: clamp(18px, 2.4vw, 30px) 0 clamp(22px, 3vw, 38px);
+}
+
+.parents-banner-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(95deg, #FDF0F4 0%, #FDF4F6 44%, #FDF8EE 72%, #FFFDF8 100%);
+  min-height: clamp(190px, 18vw, 250px);
+  display: flex;
+  align-items: center;
+}
+
+.parents-banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.parents-banner-content {
+  position: relative;
+  z-index: 2;
+  max-width: 56%;
+  padding: clamp(24px, 3vw, 42px) clamp(22px, 3.6vw, 54px);
+}
+
+.parents-banner-title {
+  font-size: clamp(20px, 2.2vw, 30px);
+  font-weight: 800;
+  color: var(--navy);
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.parents-banner-sub {
+  margin-top: 8px;
+  font-size: clamp(13.5px, 1.15vw, 17px);
+  font-weight: 500;
+  color: #243C56;
+  line-height: 1.5;
+}
+
+.parents-banner-btn {
+  margin-top: 22px;
+}
+
+@media (max-width: 960px) {
+  .resource-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .parents-banner-content {
+    max-width: 62%;
+  }
+}
+
+@media (max-width: 680px) {
+  .video-cards-grid-2.carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    gap: 12px;
+    padding: 4px 2px 10px;
+  }
+  .video-cards-grid-2.carousel-track > * {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+  }
+  .resource-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .resource-card {
+    padding: 22px 18px;
+  }
+  .resource-card-desc {
+    text-align: center;
+  }
+  .study-articles-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .parents-banner-card {
+    flex-direction: column-reverse;
+    min-height: auto;
+  }
+  .parents-banner-bg {
+    position: static;
+    height: 185px;
+    object-fit: cover;
+    object-position: right center;
+  }
+  .parents-banner-content {
+    max-width: 100%;
+    width: 100%;
+    padding: 20px 18px 22px;
+    text-align: center;
+  }
+  .parents-banner-btn {
+    margin-top: 16px;
+  }
+}
+
+@media (hover: none) {
+  .resource-card:hover {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   CONTACT PAGE (LIÊN HỆ)
+   ========================================================================== */
+.contact-page-section {
+  background: var(--white);
+  padding: clamp(28px, 3.2vw, 44px) 0 clamp(30px, 3.4vw, 48px);
+}
+
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 2.4vw, 32px);
+  align-items: stretch;
+}
+
+.contact-main-grid .consult-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-main-grid .consult-form {
+  flex: 1;
+}
+
+.contact-main-grid .consult-textarea {
+  flex: 1;
+  min-height: 118px;
+}
+
+.contact-info-card {
+  background: var(--white);
+  border: 1px solid #EAF0F6;
+  border-radius: 16px;
+  padding: clamp(24px, 2.8vw, 36px);
+  box-shadow: 0 4px 18px rgba(11, 60, 116, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.contact-info-eyebrow {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #D81B60;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 6px;
+}
+
+.contact-info-title {
+  font-size: clamp(20px, 1.9vw, 27px);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.contact-envelope-art {
+  width: clamp(92px, 8.5vw, 126px);
+  flex-shrink: 0;
+  margin-top: -6px;
+}
+
+.contact-envelope-art svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.contact-info-desc {
+  margin: 18px 0 22px;
+  font-size: 14px;
+  color: #2A435D;
+  line-height: 1.56;
+}
+
+.contact-detail-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+}
+
+.contact-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid #EEF4FA;
+}
+
+.contact-detail-item:first-child {
+  padding-top: 8px;
+}
+
+.contact-detail-item:last-child {
+  border-bottom: none;
+  padding-bottom: 4px;
+}
+
+.contact-detail-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-detail-icon.sky {
+  background: #EBF7FE;
+  color: var(--sky);
+}
+
+.contact-detail-icon.pink {
+  background: #FDECEF;
+  color: #D81B60;
+}
+
+.contact-detail-icon.green {
+  background: #F2F9E8;
+  color: #97CA3D;
+}
+
+.contact-detail-label {
+  font-size: 14.5px;
+  color: #243C56;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+
+.contact-detail-label.strong {
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.contact-detail-phone {
+  display: inline-block;
+  font-size: clamp(17px, 1.5vw, 20px);
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: 0.3px;
+}
+
+.contact-detail-phone:hover,
+.contact-detail-value:hover {
+  color: var(--sky);
+}
+
+.contact-detail-value {
+  font-size: 14px;
+  color: #2A435D;
+  line-height: 1.5;
+}
+
+/* Map Section */
+.contact-map-section {
+  background: var(--white);
+  padding: clamp(14px, 2vw, 24px) 0 clamp(26px, 3vw, 40px);
+}
+
+.contact-map-heading {
+  text-align: center;
+  font-size: clamp(20px, 2.15vw, 29px);
+  font-weight: 800;
+  color: var(--navy);
+  text-transform: uppercase;
+  line-height: 1.38;
+  margin-bottom: clamp(18px, 2.2vw, 28px);
+}
+
+.contact-map-box {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  height: clamp(260px, 24vw, 360px);
+  background: #E8F4FA;
+  border: 1px solid #DFECF7;
+  box-shadow: 0 6px 20px rgba(11, 60, 116, 0.07);
+}
+
+.contact-map-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.map-info-card {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  max-width: 340px;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 6px 22px rgba(11, 60, 116, 0.16);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  z-index: 2;
+}
+
+.map-pin-icon {
+  color: #FF7A00;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.map-card-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.map-card-address {
+  font-size: 12.5px;
+  color: #36506B;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.map-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--sky);
+}
+
+.map-card-link:hover svg {
+  transform: translateX(3px);
+}
+
+.map-expand-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(11, 60, 116, 0.16);
+  z-index: 2;
+}
+
+.map-expand-btn:hover {
+  color: var(--sky);
+}
+
+/* CONTACT PAGE RESPONSIVE */
+@media (max-width: 960px) {
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .contact-info-card {
+    padding: 20px 16px;
+  }
+  .contact-envelope-art {
+    width: 82px;
+  }
+  .contact-detail-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .contact-detail-item {
+    gap: 14px;
+    padding: 13px 0;
+  }
+  .contact-map-box {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .contact-map-iframe {
+    height: 240px;
+  }
+  .map-info-card {
+    position: static;
+    max-width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+    border-top: 1px solid #E6F0F8;
+  }
+  .program-single-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+

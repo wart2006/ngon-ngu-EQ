@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /src/admin/
+
+Sitemap: https://canhcambooks.edu.vn/sitemap.xml
